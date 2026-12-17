@@ -1,0 +1,2602 @@
+[
+ {
+  "n": 1,
+  "chapter": "HOOK",
+  "text": "If you were born as Joel Miller, you'd lose your daughter on your birthday.",
+  "words": 14,
+  "start": 0,
+  "dur": 3.89
+ },
+ {
+  "n": 2,
+  "chapter": "HOOK",
+  "text": "Then spend twenty years smuggling guns behind military walls.",
+  "words": 9,
+  "start": 4.24,
+  "dur": 2.5
+ },
+ {
+  "n": 3,
+  "chapter": "HOOK",
+  "text": "Then cross America with a girl who might save the human race.",
+  "words": 12,
+  "start": 7.09,
+  "dur": 3.33
+ },
+ {
+  "n": 4,
+  "chapter": "HOOK",
+  "text": "And what finally kills you?",
+  "words": 5,
+  "start": 10.77,
+  "dur": 1.39
+ },
+ {
+  "n": 5,
+  "chapter": "HOOK",
+  "text": "Not the infected.",
+  "words": 3,
+  "start": 12.51,
+  "dur": 0.83
+ },
+ {
+  "n": 6,
+  "chapter": "HOOK",
+  "text": "One choice you made for her.",
+  "words": 6,
+  "start": 13.69,
+  "dur": 1.67
+ },
+ {
+  "n": 7,
+  "chapter": "PROLOGUE · Austin",
+  "text": "But first, you're just a kid in Austin, Texas.",
+  "words": 9,
+  "start": 18.41,
+  "dur": 2.5
+ },
+ {
+  "n": 8,
+  "chapter": "PROLOGUE · Austin",
+  "text": "No gun.",
+  "words": 2,
+  "start": 21.26,
+  "dur": 0.6
+ },
+ {
+  "n": 9,
+  "chapter": "PROLOGUE · Austin",
+  "text": "No beard.",
+  "words": 2,
+  "start": 22.21,
+  "dur": 0.6
+ },
+ {
+  "n": 10,
+  "chapter": "PROLOGUE · Austin",
+  "text": "No scars.",
+  "words": 2,
+  "start": 23.16,
+  "dur": 0.6
+ },
+ {
+  "n": 11,
+  "chapter": "PROLOGUE · Austin",
+  "text": "The games never show your childhood.",
+  "words": 6,
+  "start": 24.11,
+  "dur": 1.67
+ },
+ {
+  "n": 12,
+  "chapter": "PROLOGUE · Austin",
+  "text": "So here's what we can piece together.",
+  "words": 7,
+  "start": 26.13,
+  "dur": 1.94
+ },
+ {
+  "n": 13,
+  "chapter": "PROLOGUE · Austin",
+  "text": "You grow up with a little brother.",
+  "words": 7,
+  "start": 28.42,
+  "dur": 1.94
+ },
+ {
+  "n": 14,
+  "chapter": "PROLOGUE · Austin",
+  "text": "His name is Tommy.",
+  "words": 4,
+  "start": 30.72,
+  "dur": 1.11
+ },
+ {
+  "n": 15,
+  "chapter": "PROLOGUE · Austin",
+  "text": "He follows you everywhere.",
+  "words": 4,
+  "start": 32.18,
+  "dur": 1.11
+ },
+ {
+  "n": 16,
+  "chapter": "PROLOGUE · Austin",
+  "text": "Into fights.",
+  "words": 2,
+  "start": 33.64,
+  "dur": 0.6
+ },
+ {
+  "n": 17,
+  "chapter": "PROLOGUE · Austin",
+  "text": "Into trouble.",
+  "words": 2,
+  "start": 34.59,
+  "dur": 0.6
+ },
+ {
+  "n": 18,
+  "chapter": "PROLOGUE · Austin",
+  "text": "Later, into much worse.",
+  "words": 4,
+  "start": 35.54,
+  "dur": 1.11
+ },
+ {
+  "n": 19,
+  "chapter": "PROLOGUE · Austin",
+  "text": "You're still young when you become a dad.",
+  "words": 8,
+  "start": 37,
+  "dur": 2.22
+ },
+ {
+  "n": 20,
+  "chapter": "PROLOGUE · Austin",
+  "text": "Barely twenty.",
+  "words": 2,
+  "start": 39.57,
+  "dur": 0.6
+ },
+ {
+  "n": 21,
+  "chapter": "PROLOGUE · Austin",
+  "text": "A daughter.",
+  "words": 2,
+  "start": 40.52,
+  "dur": 0.6
+ },
+ {
+  "n": 22,
+  "chapter": "PROLOGUE · Austin",
+  "text": "Sarah.",
+  "words": 1,
+  "start": 41.47,
+  "dur": 0.6
+ },
+ {
+  "n": 23,
+  "chapter": "PROLOGUE · Austin",
+  "text": "Her mother isn't in the picture.",
+  "words": 6,
+  "start": 42.42,
+  "dur": 1.67
+ },
+ {
+  "n": 24,
+  "chapter": "PROLOGUE · Austin",
+  "text": "So it's just the two of you, in a small house in the suburbs.",
+  "words": 14,
+  "start": 44.44,
+  "dur": 3.89
+ },
+ {
+  "n": 25,
+  "chapter": "PROLOGUE · Austin",
+  "text": "You work construction.",
+  "words": 3,
+  "start": 48.68,
+  "dur": 0.83
+ },
+ {
+  "n": 26,
+  "chapter": "PROLOGUE · Austin",
+  "text": "Long days.",
+  "words": 2,
+  "start": 49.86,
+  "dur": 0.6
+ },
+ {
+  "n": 27,
+  "chapter": "PROLOGUE · Austin",
+  "text": "Small money.",
+  "words": 2,
+  "start": 50.81,
+  "dur": 0.6
+ },
+ {
+  "n": 28,
+  "chapter": "PROLOGUE · Austin",
+  "text": "Late nights.",
+  "words": 2,
+  "start": 51.76,
+  "dur": 0.6
+ },
+ {
+  "n": 29,
+  "chapter": "PROLOGUE · Austin",
+  "text": "You miss games.",
+  "words": 3,
+  "start": 52.71,
+  "dur": 0.83
+ },
+ {
+  "n": 30,
+  "chapter": "PROLOGUE · Austin",
+  "text": "You miss dinners.",
+  "words": 3,
+  "start": 53.89,
+  "dur": 0.83
+ },
+ {
+  "n": 31,
+  "chapter": "PROLOGUE · Austin",
+  "text": "Sarah notices.",
+  "words": 2,
+  "start": 55.08,
+  "dur": 0.6
+ },
+ {
+  "n": 32,
+  "chapter": "PROLOGUE · Austin",
+  "text": "She always notices.",
+  "words": 3,
+  "start": 56.03,
+  "dur": 0.83
+ },
+ {
+  "n": 33,
+  "chapter": "PROLOGUE · Austin",
+  "text": "But she never stops waiting up for you.",
+  "words": 8,
+  "start": 57.21,
+  "dur": 2.22
+ },
+ {
+  "n": 34,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "September, 2013.",
+  "words": 2,
+  "start": 62.48,
+  "dur": 0.6
+ },
+ {
+  "n": 35,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "You turn thirty-two.",
+  "words": 3,
+  "start": 63.43,
+  "dur": 0.83
+ },
+ {
+  "n": 36,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "You come home late, again.",
+  "words": 5,
+  "start": 64.62,
+  "dur": 1.39
+ },
+ {
+  "n": 37,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "Sarah is half asleep on the couch.",
+  "words": 7,
+  "start": 66.36,
+  "dur": 1.94
+ },
+ {
+  "n": 38,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "She's been saving up for a present.",
+  "words": 7,
+  "start": 68.65,
+  "dur": 1.94
+ },
+ {
+  "n": 39,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "A watch.",
+  "words": 2,
+  "start": 70.94,
+  "dur": 0.6
+ },
+ {
+  "n": 40,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "Your old one broke, she says.",
+  "words": 6,
+  "start": 71.89,
+  "dur": 1.67
+ },
+ {
+  "n": 41,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "You put it on.",
+  "words": 4,
+  "start": 73.91,
+  "dur": 1.11
+ },
+ {
+  "n": 42,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "You promise her a movie night.",
+  "words": 6,
+  "start": 75.37,
+  "dur": 1.67
+ },
+ {
+  "n": 43,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "She falls asleep before it starts.",
+  "words": 6,
+  "start": 77.39,
+  "dur": 1.67
+ },
+ {
+  "n": 44,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "A few hours later, the phone rings.",
+  "words": 7,
+  "start": 79.41,
+  "dur": 1.94
+ },
+ {
+  "n": 45,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "It's Tommy, shouting.",
+  "words": 3,
+  "start": 81.7,
+  "dur": 0.83
+ },
+ {
+  "n": 46,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "Something about the neighbours.",
+  "words": 4,
+  "start": 82.88,
+  "dur": 1.11
+ },
+ {
+  "n": 47,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "On TV, the hospitals are full.",
+  "words": 6,
+  "start": 84.34,
+  "dur": 1.67
+ },
+ {
+  "n": 48,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "People are attacking people.",
+  "words": 4,
+  "start": 86.36,
+  "dur": 1.11
+ },
+ {
+  "n": 49,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "A fungus called Cordyceps has jumped from insects to humans.",
+  "words": 10,
+  "start": 87.82,
+  "dur": 2.78
+ },
+ {
+  "n": 50,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "It grows inside the brain.",
+  "words": 5,
+  "start": 90.95,
+  "dur": 1.39
+ },
+ {
+  "n": 51,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "And it takes over.",
+  "words": 4,
+  "start": 92.69,
+  "dur": 1.11
+ },
+ {
+  "n": 52,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "Your neighbour smashes through the back door.",
+  "words": 7,
+  "start": 94.15,
+  "dur": 1.94
+ },
+ {
+  "n": 53,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "You shoot him.",
+  "words": 3,
+  "start": 96.44,
+  "dur": 0.83
+ },
+ {
+  "n": 54,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "The first man you've ever killed.",
+  "words": 6,
+  "start": 97.63,
+  "dur": 1.67
+ },
+ {
+  "n": 55,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "Tommy pulls up in his truck.",
+  "words": 6,
+  "start": 99.64,
+  "dur": 1.67
+ },
+ {
+  "n": 56,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "The three of you drive into chaos.",
+  "words": 7,
+  "start": 101.66,
+  "dur": 1.94
+ },
+ {
+  "n": 57,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "The town is on fire.",
+  "words": 5,
+  "start": 103.96,
+  "dur": 1.39
+ },
+ {
+  "n": 58,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "A family waves for help on the side of the road.",
+  "words": 11,
+  "start": 105.69,
+  "dur": 3.06
+ },
+ {
+  "n": 59,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "You tell Tommy not to stop.",
+  "words": 6,
+  "start": 109.1,
+  "dur": 1.67
+ },
+ {
+  "n": 60,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "You've got a kid with you.",
+  "words": 6,
+  "start": 111.12,
+  "dur": 1.67
+ },
+ {
+  "n": 61,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "Then a car slams into you.",
+  "words": 6,
+  "start": 113.13,
+  "dur": 1.67
+ },
+ {
+  "n": 62,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "Sarah's leg is broken.",
+  "words": 4,
+  "start": 115.15,
+  "dur": 1.11
+ },
+ {
+  "n": 63,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "You carry her through the burning streets.",
+  "words": 7,
+  "start": 116.61,
+  "dur": 1.94
+ },
+ {
+  "n": 64,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "At the edge of the highway, a soldier stops you.",
+  "words": 10,
+  "start": 118.91,
+  "dur": 2.78
+ },
+ {
+  "n": 65,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "He gets an order over the radio.",
+  "words": 7,
+  "start": 122.03,
+  "dur": 1.94
+ },
+ {
+  "n": 66,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "And he fires.",
+  "words": 3,
+  "start": 124.33,
+  "dur": 0.83
+ },
+ {
+  "n": 67,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "Sarah is hit.",
+  "words": 3,
+  "start": 125.51,
+  "dur": 0.83
+ },
+ {
+  "n": 68,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "You hold her on the grass.",
+  "words": 6,
+  "start": 126.69,
+  "dur": 1.67
+ },
+ {
+  "n": 69,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "Begging her to stay with you.",
+  "words": 6,
+  "start": 128.71,
+  "dur": 1.67
+ },
+ {
+  "n": 70,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "She doesn't.",
+  "words": 2,
+  "start": 130.73,
+  "dur": 0.6
+ },
+ {
+  "n": 71,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "You keep the watch.",
+  "words": 4,
+  "start": 131.68,
+  "dur": 1.11
+ },
+ {
+  "n": 72,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "The glass is cracked.",
+  "words": 4,
+  "start": 133.14,
+  "dur": 1.11
+ },
+ {
+  "n": 73,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "You never fix it.",
+  "words": 4,
+  "start": 134.6,
+  "dur": 1.11
+ },
+ {
+  "n": 74,
+  "chapter": "CHAPTER I · Your Birthday",
+  "text": "Remember that watch.",
+  "words": 3,
+  "start": 136.06,
+  "dur": 0.83
+ },
+ {
+  "n": 75,
+  "chapter": "CHAPTER II · Twenty Years",
+  "text": "Now jump twenty years.",
+  "words": 4,
+  "start": 139.94,
+  "dur": 1.11
+ },
+ {
+  "n": 76,
+  "chapter": "CHAPTER II · Twenty Years",
+  "text": "2033.",
+  "words": 1,
+  "start": 141.41,
+  "dur": 0.6
+ },
+ {
+  "n": 77,
+  "chapter": "CHAPTER II · Twenty Years",
+  "text": "The world you knew is gone.",
+  "words": 6,
+  "start": 142.36,
+  "dur": 1.67
+ },
+ {
+  "n": 78,
+  "chapter": "CHAPTER II · Twenty Years",
+  "text": "Over half of humanity is dead or infected.",
+  "words": 8,
+  "start": 144.37,
+  "dur": 2.22
+ },
+ {
+  "n": 79,
+  "chapter": "CHAPTER II · Twenty Years",
+  "text": "The infected come in stages.",
+  "words": 5,
+  "start": 146.94,
+  "dur": 1.39
+ },
+ {
+  "n": 80,
+  "chapter": "CHAPTER II · Twenty Years",
+  "text": "Runners, who sprint and scream.",
+  "words": 5,
+  "start": 148.68,
+  "dur": 1.39
+ },
+ {
+  "n": 81,
+  "chapter": "CHAPTER II · Twenty Years",
+  "text": "Clickers, blind, who hunt by sound.",
+  "words": 6,
+  "start": 150.42,
+  "dur": 1.67
+ },
+ {
+  "n": 82,
+  "chapter": "CHAPTER II · Twenty Years",
+  "text": "One bite, and you're next.",
+  "words": 5,
+  "start": 152.44,
+  "dur": 1.39
+ },
+ {
+  "n": 83,
+  "chapter": "CHAPTER II · Twenty Years",
+  "text": "What's left of the living hides in quarantine zones, run by the military.",
+  "words": 13,
+  "start": 154.18,
+  "dur": 3.61
+ },
+ {
+  "n": 84,
+  "chapter": "CHAPTER II · Twenty Years",
+  "text": "Yours is Boston.",
+  "words": 3,
+  "start": 158.14,
+  "dur": 0.83
+ },
+ {
+  "n": 85,
+  "chapter": "CHAPTER II · Twenty Years",
+  "text": "Gray walls.",
+  "words": 2,
+  "start": 159.32,
+  "dur": 0.6
+ },
+ {
+  "n": 86,
+  "chapter": "CHAPTER II · Twenty Years",
+  "text": "Ration cards.",
+  "words": 2,
+  "start": 160.27,
+  "dur": 0.6
+ },
+ {
+  "n": 87,
+  "chapter": "CHAPTER II · Twenty Years",
+  "text": "Public executions.",
+  "words": 2,
+  "start": 161.22,
+  "dur": 0.6
+ },
+ {
+  "n": 88,
+  "chapter": "CHAPTER II · Twenty Years",
+  "text": "You're fifty-two now.",
+  "words": 3,
+  "start": 162.17,
+  "dur": 0.83
+ },
+ {
+  "n": 89,
+  "chapter": "CHAPTER II · Twenty Years",
+  "text": "And you don't build anything anymore.",
+  "words": 6,
+  "start": 163.36,
+  "dur": 1.67
+ },
+ {
+  "n": 90,
+  "chapter": "CHAPTER II · Twenty Years",
+  "text": "You're a smuggler.",
+  "words": 3,
+  "start": 165.37,
+  "dur": 0.83
+ },
+ {
+  "n": 91,
+  "chapter": "CHAPTER II · Twenty Years",
+  "text": "Guns.",
+  "words": 1,
+  "start": 166.56,
+  "dur": 0.6
+ },
+ {
+  "n": 92,
+  "chapter": "CHAPTER II · Twenty Years",
+  "text": "Pills.",
+  "words": 1,
+  "start": 167.51,
+  "dur": 0.6
+ },
+ {
+  "n": 93,
+  "chapter": "CHAPTER II · Twenty Years",
+  "text": "Anything that pays.",
+  "words": 3,
+  "start": 168.46,
+  "dur": 0.83
+ },
+ {
+  "n": 94,
+  "chapter": "CHAPTER II · Twenty Years",
+  "text": "Your partner is a woman named Tess.",
+  "words": 7,
+  "start": 169.64,
+  "dur": 1.94
+ },
+ {
+  "n": 95,
+  "chapter": "CHAPTER II · Twenty Years",
+  "text": "She's tough, quick and smarter than you.",
+  "words": 7,
+  "start": 171.93,
+  "dur": 1.94
+ },
+ {
+  "n": 96,
+  "chapter": "CHAPTER II · Twenty Years",
+  "text": "She's the closest thing you have to a friend.",
+  "words": 9,
+  "start": 174.23,
+  "dur": 2.5
+ },
+ {
+  "n": 97,
+  "chapter": "CHAPTER II · Twenty Years",
+  "text": "Tommy?",
+  "words": 1,
+  "start": 177.08,
+  "dur": 0.6
+ },
+ {
+  "n": 98,
+  "chapter": "CHAPTER II · Twenty Years",
+  "text": "Gone.",
+  "words": 1,
+  "start": 178.03,
+  "dur": 0.6
+ },
+ {
+  "n": 99,
+  "chapter": "CHAPTER II · Twenty Years",
+  "text": "He joined a rebel group called the Fireflies.",
+  "words": 8,
+  "start": 178.98,
+  "dur": 2.22
+ },
+ {
+  "n": 100,
+  "chapter": "CHAPTER II · Twenty Years",
+  "text": "You two haven't spoken in years.",
+  "words": 6,
+  "start": 181.55,
+  "dur": 1.67
+ },
+ {
+  "n": 101,
+  "chapter": "CHAPTER II · Twenty Years",
+  "text": "You don't talk about Sarah.",
+  "words": 5,
+  "start": 183.57,
+  "dur": 1.39
+ },
+ {
+  "n": 102,
+  "chapter": "CHAPTER II · Twenty Years",
+  "text": "You don't talk about anything.",
+  "words": 5,
+  "start": 185.31,
+  "dur": 1.39
+ },
+ {
+  "n": 103,
+  "chapter": "CHAPTER II · Twenty Years",
+  "text": "But look at your wrist.",
+  "words": 5,
+  "start": 187.04,
+  "dur": 1.39
+ },
+ {
+  "n": 104,
+  "chapter": "CHAPTER II · Twenty Years",
+  "text": "The cracked watch is still there.",
+  "words": 6,
+  "start": 188.78,
+  "dur": 1.67
+ },
+ {
+  "n": 105,
+  "chapter": "CHAPTER III · Cargo",
+  "text": "A dealer named Robert sells your guns to someone else.",
+  "words": 10,
+  "start": 193.5,
+  "dur": 2.78
+ },
+ {
+  "n": 106,
+  "chapter": "CHAPTER III · Cargo",
+  "text": "You and Tess track him down.",
+  "words": 6,
+  "start": 196.63,
+  "dur": 1.67
+ },
+ {
+  "n": 107,
+  "chapter": "CHAPTER III · Cargo",
+  "text": "And you make sure he never sells anything again.",
+  "words": 9,
+  "start": 198.64,
+  "dur": 2.5
+ },
+ {
+  "n": 108,
+  "chapter": "CHAPTER III · Cargo",
+  "text": "The buyer was Marlene.",
+  "words": 4,
+  "start": 201.49,
+  "dur": 1.11
+ },
+ {
+  "n": 109,
+  "chapter": "CHAPTER III · Cargo",
+  "text": "The leader of the Fireflies.",
+  "words": 5,
+  "start": 202.96,
+  "dur": 1.39
+ },
+ {
+  "n": 110,
+  "chapter": "CHAPTER III · Cargo",
+  "text": "She's wounded, and she needs a favour.",
+  "words": 7,
+  "start": 204.69,
+  "dur": 1.94
+ },
+ {
+  "n": 111,
+  "chapter": "CHAPTER III · Cargo",
+  "text": "Get a package out of the city.",
+  "words": 7,
+  "start": 206.99,
+  "dur": 1.94
+ },
+ {
+  "n": 112,
+  "chapter": "CHAPTER III · Cargo",
+  "text": "Pay is double the guns.",
+  "words": 5,
+  "start": 209.28,
+  "dur": 1.39
+ },
+ {
+  "n": 113,
+  "chapter": "CHAPTER III · Cargo",
+  "text": "The package is a girl.",
+  "words": 5,
+  "start": 211.02,
+  "dur": 1.39
+ },
+ {
+  "n": 114,
+  "chapter": "CHAPTER III · Cargo",
+  "text": "Fourteen.",
+  "words": 1,
+  "start": 212.76,
+  "dur": 0.6
+ },
+ {
+  "n": 115,
+  "chapter": "CHAPTER III · Cargo",
+  "text": "Smart mouth.",
+  "words": 2,
+  "start": 213.71,
+  "dur": 0.6
+ },
+ {
+  "n": 116,
+  "chapter": "CHAPTER III · Cargo",
+  "text": "Ellie.",
+  "words": 1,
+  "start": 214.66,
+  "dur": 0.6
+ },
+ {
+  "n": 117,
+  "chapter": "CHAPTER III · Cargo",
+  "text": "To you, she's cargo.",
+  "words": 4,
+  "start": 215.61,
+  "dur": 1.11
+ },
+ {
+  "n": 118,
+  "chapter": "CHAPTER III · Cargo",
+  "text": "Deliver it, get paid, forget it.",
+  "words": 6,
+  "start": 217.07,
+  "dur": 1.67
+ },
+ {
+  "n": 119,
+  "chapter": "CHAPTER III · Cargo",
+  "text": "That night, a patrol stops you.",
+  "words": 6,
+  "start": 219.09,
+  "dur": 1.67
+ },
+ {
+  "n": 120,
+  "chapter": "CHAPTER III · Cargo",
+  "text": "A scanner checks her for infection.",
+  "words": 6,
+  "start": 221.11,
+  "dur": 1.67
+ },
+ {
+  "n": 121,
+  "chapter": "CHAPTER III · Cargo",
+  "text": "And you see the bite on her arm.",
+  "words": 8,
+  "start": 223.12,
+  "dur": 2.22
+ },
+ {
+  "n": 122,
+  "chapter": "CHAPTER III · Cargo",
+  "text": "Three weeks old.",
+  "words": 3,
+  "start": 225.69,
+  "dur": 0.83
+ },
+ {
+  "n": 123,
+  "chapter": "CHAPTER III · Cargo",
+  "text": "Anyone else would have turned in two days.",
+  "words": 8,
+  "start": 226.88,
+  "dur": 2.22
+ },
+ {
+  "n": 124,
+  "chapter": "CHAPTER III · Cargo",
+  "text": "She didn't.",
+  "words": 2,
+  "start": 229.45,
+  "dur": 0.6
+ },
+ {
+  "n": 125,
+  "chapter": "CHAPTER III · Cargo",
+  "text": "Ellie is immune.",
+  "words": 3,
+  "start": 230.4,
+  "dur": 0.83
+ },
+ {
+  "n": 126,
+  "chapter": "CHAPTER III · Cargo",
+  "text": "Her blood might hold the cure.",
+  "words": 6,
+  "start": 231.58,
+  "dur": 1.67
+ },
+ {
+  "n": 127,
+  "chapter": "CHAPTER III · Cargo",
+  "text": "You cross the ruins of Boston to the old Capitol building.",
+  "words": 11,
+  "start": 233.6,
+  "dur": 3.06
+ },
+ {
+  "n": 128,
+  "chapter": "CHAPTER III · Cargo",
+  "text": "The Fireflies there are already dead.",
+  "words": 6,
+  "start": 237.01,
+  "dur": 1.67
+ },
+ {
+  "n": 129,
+  "chapter": "CHAPTER III · Cargo",
+  "text": "And then Tess shows you her neck.",
+  "words": 7,
+  "start": 239.02,
+  "dur": 1.94
+ },
+ {
+  "n": 130,
+  "chapter": "CHAPTER III · Cargo",
+  "text": "She was bitten on the way.",
+  "words": 6,
+  "start": 241.32,
+  "dur": 1.67
+ },
+ {
+  "n": 131,
+  "chapter": "CHAPTER III · Cargo",
+  "text": "The soldiers are coming.",
+  "words": 4,
+  "start": 243.33,
+  "dur": 1.11
+ },
+ {
+  "n": 132,
+  "chapter": "CHAPTER III · Cargo",
+  "text": "She stays behind to hold them off.",
+  "words": 7,
+  "start": 244.79,
+  "dur": 1.94
+ },
+ {
+  "n": 133,
+  "chapter": "CHAPTER III · Cargo",
+  "text": "Her last words are an order.",
+  "words": 6,
+  "start": 247.09,
+  "dur": 1.67
+ },
+ {
+  "n": 134,
+  "chapter": "CHAPTER III · Cargo",
+  "text": "Get the girl where she needs to go.",
+  "words": 8,
+  "start": 249.11,
+  "dur": 2.22
+ },
+ {
+  "n": 135,
+  "chapter": "CHAPTER IV · The Road",
+  "text": "So you head west.",
+  "words": 4,
+  "start": 254.38,
+  "dur": 1.11
+ },
+ {
+  "n": 136,
+  "chapter": "CHAPTER IV · The Road",
+  "text": "First, a dead town called Lincoln, and an old contact named Bill.",
+  "words": 12,
+  "start": 255.84,
+  "dur": 3.33
+ },
+ {
+  "n": 137,
+  "chapter": "CHAPTER IV · The Road",
+  "text": "Bill trusts no one.",
+  "words": 4,
+  "start": 259.52,
+  "dur": 1.11
+ },
+ {
+  "n": 138,
+  "chapter": "CHAPTER IV · The Road",
+  "text": "His whole town is wired with traps.",
+  "words": 7,
+  "start": 260.98,
+  "dur": 1.94
+ },
+ {
+  "n": 139,
+  "chapter": "CHAPTER IV · The Road",
+  "text": "He owes you, so he helps you.",
+  "words": 7,
+  "start": 263.28,
+  "dur": 1.94
+ },
+ {
+  "n": 140,
+  "chapter": "CHAPTER IV · The Road",
+  "text": "Barely.",
+  "words": 1,
+  "start": 265.57,
+  "dur": 0.6
+ },
+ {
+  "n": 141,
+  "chapter": "CHAPTER IV · The Road",
+  "text": "You find his partner, Frank, hanging from a rope.",
+  "words": 9,
+  "start": 266.52,
+  "dur": 2.5
+ },
+ {
+  "n": 142,
+  "chapter": "CHAPTER IV · The Road",
+  "text": "Bitten, and done.",
+  "words": 3,
+  "start": 269.37,
+  "dur": 0.83
+ },
+ {
+  "n": 143,
+  "chapter": "CHAPTER IV · The Road",
+  "text": "Bill gives you a car anyway.",
+  "words": 6,
+  "start": 270.56,
+  "dur": 1.67
+ },
+ {
+  "n": 144,
+  "chapter": "CHAPTER IV · The Road",
+  "text": "In Pittsburgh, a man waves you down for help.",
+  "words": 9,
+  "start": 272.57,
+  "dur": 2.5
+ },
+ {
+  "n": 145,
+  "chapter": "CHAPTER IV · The Road",
+  "text": "It's a trap.",
+  "words": 3,
+  "start": 275.42,
+  "dur": 0.83
+ },
+ {
+  "n": 146,
+  "chapter": "CHAPTER IV · The Road",
+  "text": "Hunters.",
+  "words": 1,
+  "start": 276.61,
+  "dur": 0.6
+ },
+ {
+  "n": 147,
+  "chapter": "CHAPTER IV · The Road",
+  "text": "They kill travellers for their supplies.",
+  "words": 6,
+  "start": 277.56,
+  "dur": 1.67
+ },
+ {
+  "n": 148,
+  "chapter": "CHAPTER IV · The Road",
+  "text": "You fight your way through the city.",
+  "words": 7,
+  "start": 279.57,
+  "dur": 1.94
+ },
+ {
+  "n": 149,
+  "chapter": "CHAPTER IV · The Road",
+  "text": "And you end up with two brothers.",
+  "words": 7,
+  "start": 281.87,
+  "dur": 1.94
+ },
+ {
+  "n": 150,
+  "chapter": "CHAPTER IV · The Road",
+  "text": "Henry, and little Sam.",
+  "words": 4,
+  "start": 284.16,
+  "dur": 1.11
+ },
+ {
+  "n": 151,
+  "chapter": "CHAPTER IV · The Road",
+  "text": "For one night, it feels like a family.",
+  "words": 8,
+  "start": 285.62,
+  "dur": 2.22
+ },
+ {
+  "n": 152,
+  "chapter": "CHAPTER IV · The Road",
+  "text": "Sam and Ellie play like normal kids.",
+  "words": 7,
+  "start": 288.19,
+  "dur": 1.94
+ },
+ {
+  "n": 153,
+  "chapter": "CHAPTER IV · The Road",
+  "text": "They talk about growing up.",
+  "words": 5,
+  "start": 290.49,
+  "dur": 1.39
+ },
+ {
+  "n": 154,
+  "chapter": "CHAPTER IV · The Road",
+  "text": "In the morning, Sam is bitten.",
+  "words": 6,
+  "start": 292.23,
+  "dur": 1.67
+ },
+ {
+  "n": 155,
+  "chapter": "CHAPTER IV · The Road",
+  "text": "He turns.",
+  "words": 2,
+  "start": 294.24,
+  "dur": 0.6
+ },
+ {
+  "n": 156,
+  "chapter": "CHAPTER IV · The Road",
+  "text": "Henry shoots his own brother.",
+  "words": 5,
+  "start": 295.19,
+  "dur": 1.39
+ },
+ {
+  "n": 157,
+  "chapter": "CHAPTER IV · The Road",
+  "text": "Then himself.",
+  "words": 2,
+  "start": 296.93,
+  "dur": 0.6
+ },
+ {
+  "n": 158,
+  "chapter": "CHAPTER IV · The Road",
+  "text": "Ellie watches all of it.",
+  "words": 5,
+  "start": 297.88,
+  "dur": 1.39
+ },
+ {
+  "n": 159,
+  "chapter": "CHAPTER IV · The Road",
+  "text": "So do you.",
+  "words": 3,
+  "start": 299.62,
+  "dur": 0.83
+ },
+ {
+  "n": 160,
+  "chapter": "CHAPTER IV · The Road",
+  "text": "And for the first time in twenty years,",
+  "words": 8,
+  "start": 300.81,
+  "dur": 2.22
+ },
+ {
+  "n": 161,
+  "chapter": "CHAPTER IV · The Road",
+  "text": "you're scared of losing someone.",
+  "words": 5,
+  "start": 303.38,
+  "dur": 1.39
+ },
+ {
+  "n": 162,
+  "chapter": "CHAPTER V · Brothers",
+  "text": "Fall.",
+  "words": 1,
+  "start": 307.82,
+  "dur": 0.6
+ },
+ {
+  "n": 163,
+  "chapter": "CHAPTER V · Brothers",
+  "text": "You finally find Tommy.",
+  "words": 4,
+  "start": 308.77,
+  "dur": 1.11
+ },
+ {
+  "n": 164,
+  "chapter": "CHAPTER V · Brothers",
+  "text": "He left the Fireflies years ago.",
+  "words": 6,
+  "start": 310.23,
+  "dur": 1.67
+ },
+ {
+  "n": 165,
+  "chapter": "CHAPTER V · Brothers",
+  "text": "He's married now, to a woman named Maria.",
+  "words": 8,
+  "start": 312.24,
+  "dur": 2.22
+ },
+ {
+  "n": 166,
+  "chapter": "CHAPTER V · Brothers",
+  "text": "They run a town in Jackson, Wyoming, around an old dam.",
+  "words": 11,
+  "start": 314.82,
+  "dur": 3.06
+ },
+ {
+  "n": 167,
+  "chapter": "CHAPTER V · Brothers",
+  "text": "Power.",
+  "words": 1,
+  "start": 318.22,
+  "dur": 0.6
+ },
+ {
+  "n": 168,
+  "chapter": "CHAPTER V · Brothers",
+  "text": "Horses.",
+  "words": 1,
+  "start": 319.17,
+  "dur": 0.6
+ },
+ {
+  "n": 169,
+  "chapter": "CHAPTER V · Brothers",
+  "text": "Kids.",
+  "words": 1,
+  "start": 320.12,
+  "dur": 0.6
+ },
+ {
+  "n": 170,
+  "chapter": "CHAPTER V · Brothers",
+  "text": "A real town.",
+  "words": 3,
+  "start": 321.07,
+  "dur": 0.83
+ },
+ {
+  "n": 171,
+  "chapter": "CHAPTER V · Brothers",
+  "text": "Tommy offers you a photo of Sarah.",
+  "words": 7,
+  "start": 322.26,
+  "dur": 1.94
+ },
+ {
+  "n": 172,
+  "chapter": "CHAPTER V · Brothers",
+  "text": "You won't even look at it.",
+  "words": 6,
+  "start": 324.55,
+  "dur": 1.67
+ },
+ {
+  "n": 173,
+  "chapter": "CHAPTER V · Brothers",
+  "text": "So you make a plan.",
+  "words": 5,
+  "start": 326.57,
+  "dur": 1.39
+ },
+ {
+  "n": 174,
+  "chapter": "CHAPTER V · Brothers",
+  "text": "Tommy takes Ellie the rest of the way.",
+  "words": 8,
+  "start": 328.31,
+  "dur": 2.22
+ },
+ {
+  "n": 175,
+  "chapter": "CHAPTER V · Brothers",
+  "text": "You go home.",
+  "words": 3,
+  "start": 330.88,
+  "dur": 0.83
+ },
+ {
+  "n": 176,
+  "chapter": "CHAPTER V · Brothers",
+  "text": "Ellie finds out.",
+  "words": 3,
+  "start": 332.06,
+  "dur": 0.83
+ },
+ {
+  "n": 177,
+  "chapter": "CHAPTER V · Brothers",
+  "text": "She steals a horse and runs.",
+  "words": 6,
+  "start": 333.24,
+  "dur": 1.67
+ },
+ {
+  "n": 178,
+  "chapter": "CHAPTER V · Brothers",
+  "text": "When you find her, she screams at you.",
+  "words": 8,
+  "start": 335.26,
+  "dur": 2.22
+ },
+ {
+  "n": 179,
+  "chapter": "CHAPTER V · Brothers",
+  "text": "Everyone she's cared for has either died or left her.",
+  "words": 10,
+  "start": 337.83,
+  "dur": 2.78
+ },
+ {
+  "n": 180,
+  "chapter": "CHAPTER V · Brothers",
+  "text": "You tell her she's not your daughter.",
+  "words": 7,
+  "start": 340.96,
+  "dur": 1.94
+ },
+ {
+  "n": 181,
+  "chapter": "CHAPTER V · Brothers",
+  "text": "And you sure as hell aren't her dad.",
+  "words": 8,
+  "start": 343.26,
+  "dur": 2.22
+ },
+ {
+  "n": 182,
+  "chapter": "CHAPTER V · Brothers",
+  "text": "Tommy saddles up to take her.",
+  "words": 6,
+  "start": 345.83,
+  "dur": 1.67
+ },
+ {
+  "n": 183,
+  "chapter": "CHAPTER V · Brothers",
+  "text": "And you can't let her go.",
+  "words": 6,
+  "start": 347.84,
+  "dur": 1.67
+ },
+ {
+  "n": 184,
+  "chapter": "CHAPTER V · Brothers",
+  "text": "You take her yourself.",
+  "words": 4,
+  "start": 349.86,
+  "dur": 1.11
+ },
+ {
+  "n": 185,
+  "chapter": "CHAPTER VI · Winter",
+  "text": "A university in Colorado.",
+  "words": 4,
+  "start": 354.02,
+  "dur": 1.11
+ },
+ {
+  "n": 186,
+  "chapter": "CHAPTER VI · Winter",
+  "text": "The Fireflies were supposed to be here.",
+  "words": 7,
+  "start": 355.48,
+  "dur": 1.94
+ },
+ {
+  "n": 187,
+  "chapter": "CHAPTER VI · Winter",
+  "text": "They're gone.",
+  "words": 2,
+  "start": 357.78,
+  "dur": 0.6
+ },
+ {
+  "n": 188,
+  "chapter": "CHAPTER VI · Winter",
+  "text": "On the way out, bandits jump you.",
+  "words": 7,
+  "start": 358.73,
+  "dur": 1.94
+ },
+ {
+  "n": 189,
+  "chapter": "CHAPTER VI · Winter",
+  "text": "You fall from a balcony.",
+  "words": 5,
+  "start": 361.02,
+  "dur": 1.39
+ },
+ {
+  "n": 190,
+  "chapter": "CHAPTER VI · Winter",
+  "text": "A steel bar goes straight through your stomach.",
+  "words": 8,
+  "start": 362.76,
+  "dur": 2.22
+ },
+ {
+  "n": 191,
+  "chapter": "CHAPTER VI · Winter",
+  "text": "Ellie gets you onto the horse.",
+  "words": 6,
+  "start": 365.33,
+  "dur": 1.67
+ },
+ {
+  "n": 192,
+  "chapter": "CHAPTER VI · Winter",
+  "text": "Then everything goes dark.",
+  "words": 4,
+  "start": 367.35,
+  "dur": 1.11
+ },
+ {
+  "n": 193,
+  "chapter": "CHAPTER VI · Winter",
+  "text": "Now it's winter.",
+  "words": 3,
+  "start": 368.81,
+  "dur": 0.83
+ },
+ {
+  "n": 194,
+  "chapter": "CHAPTER VI · Winter",
+  "text": "You're on a mattress, burning with fever.",
+  "words": 7,
+  "start": 369.99,
+  "dur": 1.94
+ },
+ {
+  "n": 195,
+  "chapter": "CHAPTER VI · Winter",
+  "text": "And the girl you were protecting is protecting you.",
+  "words": 9,
+  "start": 372.29,
+  "dur": 2.5
+ },
+ {
+  "n": 196,
+  "chapter": "CHAPTER VI · Winter",
+  "text": "Ellie hunts alone in the snow.",
+  "words": 6,
+  "start": 375.14,
+  "dur": 1.67
+ },
+ {
+  "n": 197,
+  "chapter": "CHAPTER VI · Winter",
+  "text": "She brings down a deer.",
+  "words": 5,
+  "start": 377.16,
+  "dur": 1.39
+ },
+ {
+  "n": 198,
+  "chapter": "CHAPTER VI · Winter",
+  "text": "Two strangers find her.",
+  "words": 4,
+  "start": 378.89,
+  "dur": 1.11
+ },
+ {
+  "n": 199,
+  "chapter": "CHAPTER VI · Winter",
+  "text": "Their leader is a man named David.",
+  "words": 7,
+  "start": 380.36,
+  "dur": 1.94
+ },
+ {
+  "n": 200,
+  "chapter": "CHAPTER VI · Winter",
+  "text": "He's kind.",
+  "words": 2,
+  "start": 382.65,
+  "dur": 0.6
+ },
+ {
+  "n": 201,
+  "chapter": "CHAPTER VI · Winter",
+  "text": "He's calm.",
+  "words": 2,
+  "start": 383.6,
+  "dur": 0.6
+ },
+ {
+  "n": 202,
+  "chapter": "CHAPTER VI · Winter",
+  "text": "He gives her medicine for you.",
+  "words": 6,
+  "start": 384.55,
+  "dur": 1.67
+ },
+ {
+  "n": 203,
+  "chapter": "CHAPTER VI · Winter",
+  "text": "And he's a cannibal.",
+  "words": 4,
+  "start": 386.57,
+  "dur": 1.11
+ },
+ {
+  "n": 204,
+  "chapter": "CHAPTER VI · Winter",
+  "text": "You wake up, barely able to stand.",
+  "words": 7,
+  "start": 388.03,
+  "dur": 1.94
+ },
+ {
+  "n": 205,
+  "chapter": "CHAPTER VI · Winter",
+  "text": "You find two of David's men.",
+  "words": 6,
+  "start": 390.32,
+  "dur": 1.67
+ },
+ {
+  "n": 206,
+  "chapter": "CHAPTER VI · Winter",
+  "text": "And you make them tell you where she is.",
+  "words": 9,
+  "start": 392.34,
+  "dur": 2.5
+ },
+ {
+  "n": 207,
+  "chapter": "CHAPTER VI · Winter",
+  "text": "They don't survive it.",
+  "words": 4,
+  "start": 395.19,
+  "dur": 1.11
+ },
+ {
+  "n": 208,
+  "chapter": "CHAPTER VI · Winter",
+  "text": "Ellie is in a burning restaurant.",
+  "words": 6,
+  "start": 396.65,
+  "dur": 1.67
+ },
+ {
+  "n": 209,
+  "chapter": "CHAPTER VI · Winter",
+  "text": "She's just killed David with a machete.",
+  "words": 7,
+  "start": 398.67,
+  "dur": 1.94
+ },
+ {
+  "n": 210,
+  "chapter": "CHAPTER VI · Winter",
+  "text": "And she can't stop hitting him.",
+  "words": 6,
+  "start": 400.96,
+  "dur": 1.67
+ },
+ {
+  "n": 211,
+  "chapter": "CHAPTER VI · Winter",
+  "text": "You pull her off.",
+  "words": 4,
+  "start": 402.98,
+  "dur": 1.11
+ },
+ {
+  "n": 212,
+  "chapter": "CHAPTER VI · Winter",
+  "text": "You hold her.",
+  "words": 3,
+  "start": 404.44,
+  "dur": 0.83
+ },
+ {
+  "n": 213,
+  "chapter": "CHAPTER VI · Winter",
+  "text": "And you call her baby girl.",
+  "words": 6,
+  "start": 405.62,
+  "dur": 1.67
+ },
+ {
+  "n": 214,
+  "chapter": "CHAPTER VI · Winter",
+  "text": "The last person you called that was Sarah.",
+  "words": 8,
+  "start": 407.64,
+  "dur": 2.22
+ },
+ {
+  "n": 215,
+  "chapter": "CHAPTER VII · Giraffes",
+  "text": "Spring.",
+  "words": 1,
+  "start": 412.91,
+  "dur": 0.6
+ },
+ {
+  "n": 216,
+  "chapter": "CHAPTER VII · Giraffes",
+  "text": "You can walk again.",
+  "words": 4,
+  "start": 413.86,
+  "dur": 1.11
+ },
+ {
+  "n": 217,
+  "chapter": "CHAPTER VII · Giraffes",
+  "text": "Ellie is quiet now.",
+  "words": 4,
+  "start": 415.32,
+  "dur": 1.11
+ },
+ {
+  "n": 218,
+  "chapter": "CHAPTER VII · Giraffes",
+  "text": "She barely talks.",
+  "words": 3,
+  "start": 416.78,
+  "dur": 0.83
+ },
+ {
+  "n": 219,
+  "chapter": "CHAPTER VII · Giraffes",
+  "text": "Then, in the ruins of Salt Lake City, she runs ahead.",
+  "words": 11,
+  "start": 417.97,
+  "dur": 3.06
+ },
+ {
+  "n": 220,
+  "chapter": "CHAPTER VII · Giraffes",
+  "text": "And stops.",
+  "words": 2,
+  "start": 421.37,
+  "dur": 0.6
+ },
+ {
+  "n": 221,
+  "chapter": "CHAPTER VII · Giraffes",
+  "text": "A herd of giraffes, walking through the streets.",
+  "words": 8,
+  "start": 422.32,
+  "dur": 2.22
+ },
+ {
+  "n": 222,
+  "chapter": "CHAPTER VII · Giraffes",
+  "text": "For a minute she's just a kid again.",
+  "words": 8,
+  "start": 424.89,
+  "dur": 2.22
+ },
+ {
+  "n": 223,
+  "chapter": "CHAPTER VII · Giraffes",
+  "text": "And you say what you've been thinking for weeks.",
+  "words": 9,
+  "start": 427.47,
+  "dur": 2.5
+ },
+ {
+  "n": 224,
+  "chapter": "CHAPTER VII · Giraffes",
+  "text": "You don't have to do this.",
+  "words": 6,
+  "start": 430.32,
+  "dur": 1.67
+ },
+ {
+  "n": 225,
+  "chapter": "CHAPTER VII · Giraffes",
+  "text": "You could turn around.",
+  "words": 4,
+  "start": 432.33,
+  "dur": 1.11
+ },
+ {
+  "n": 226,
+  "chapter": "CHAPTER VII · Giraffes",
+  "text": "Go back to Jackson.",
+  "words": 4,
+  "start": 433.79,
+  "dur": 1.11
+ },
+ {
+  "n": 227,
+  "chapter": "CHAPTER VII · Giraffes",
+  "text": "Live a quiet life.",
+  "words": 4,
+  "start": 435.26,
+  "dur": 1.11
+ },
+ {
+  "n": 228,
+  "chapter": "CHAPTER VII · Giraffes",
+  "text": "She says no.",
+  "words": 3,
+  "start": 436.72,
+  "dur": 0.83
+ },
+ {
+  "n": 229,
+  "chapter": "CHAPTER VII · Giraffes",
+  "text": "After everything she's lost, it can't be for nothing.",
+  "words": 9,
+  "start": 437.9,
+  "dur": 2.5
+ },
+ {
+  "n": 230,
+  "chapter": "CHAPTER VII · Giraffes",
+  "text": "So you keep going.",
+  "words": 4,
+  "start": 440.75,
+  "dur": 1.11
+ },
+ {
+  "n": 231,
+  "chapter": "CHAPTER VII · Giraffes",
+  "text": "In a flooded tunnel, the water pulls Ellie under.",
+  "words": 9,
+  "start": 442.21,
+  "dur": 2.5
+ },
+ {
+  "n": 232,
+  "chapter": "CHAPTER VII · Giraffes",
+  "text": "You drag her out.",
+  "words": 4,
+  "start": 445.06,
+  "dur": 1.11
+ },
+ {
+  "n": 233,
+  "chapter": "CHAPTER VII · Giraffes",
+  "text": "She's not breathing.",
+  "words": 3,
+  "start": 446.52,
+  "dur": 0.83
+ },
+ {
+  "n": 234,
+  "chapter": "CHAPTER VII · Giraffes",
+  "text": "And before you can help her, someone knocks you out.",
+  "words": 10,
+  "start": 447.71,
+  "dur": 2.78
+ },
+ {
+  "n": 235,
+  "chapter": "CHAPTER VIII · The Hospital",
+  "text": "You wake up in a hospital bed.",
+  "words": 7,
+  "start": 453.53,
+  "dur": 1.94
+ },
+ {
+  "n": 236,
+  "chapter": "CHAPTER VIII · The Hospital",
+  "text": "Fireflies.",
+  "words": 1,
+  "start": 455.83,
+  "dur": 0.6
+ },
+ {
+  "n": 237,
+  "chapter": "CHAPTER VIII · The Hospital",
+  "text": "Marlene is there.",
+  "words": 3,
+  "start": 456.78,
+  "dur": 0.83
+ },
+ {
+  "n": 238,
+  "chapter": "CHAPTER VIII · The Hospital",
+  "text": "They're already preparing Ellie for surgery.",
+  "words": 6,
+  "start": 457.96,
+  "dur": 1.67
+ },
+ {
+  "n": 239,
+  "chapter": "CHAPTER VIII · The Hospital",
+  "text": "The fungus grows in her brain.",
+  "words": 6,
+  "start": 459.98,
+  "dur": 1.67
+ },
+ {
+  "n": 240,
+  "chapter": "CHAPTER VIII · The Hospital",
+  "text": "To make a cure, they have to take it out.",
+  "words": 10,
+  "start": 461.99,
+  "dur": 2.78
+ },
+ {
+  "n": 241,
+  "chapter": "CHAPTER VIII · The Hospital",
+  "text": "She won't wake up.",
+  "words": 4,
+  "start": 465.12,
+  "dur": 1.11
+ },
+ {
+  "n": 242,
+  "chapter": "CHAPTER VIII · The Hospital",
+  "text": "Marlene says she's sorry.",
+  "words": 4,
+  "start": 466.58,
+  "dur": 1.11
+ },
+ {
+  "n": 243,
+  "chapter": "CHAPTER VIII · The Hospital",
+  "text": "She's already decided.",
+  "words": 3,
+  "start": 468.04,
+  "dur": 0.83
+ },
+ {
+  "n": 244,
+  "chapter": "CHAPTER VIII · The Hospital",
+  "text": "Ellie never even got a say.",
+  "words": 6,
+  "start": 469.23,
+  "dur": 1.67
+ },
+ {
+  "n": 245,
+  "chapter": "CHAPTER VIII · The Hospital",
+  "text": "You don't hear the rest.",
+  "words": 5,
+  "start": 471.24,
+  "dur": 1.39
+ },
+ {
+  "n": 246,
+  "chapter": "CHAPTER VIII · The Hospital",
+  "text": "You fight your way through the whole hospital.",
+  "words": 8,
+  "start": 472.98,
+  "dur": 2.22
+ },
+ {
+  "n": 247,
+  "chapter": "CHAPTER VIII · The Hospital",
+  "text": "Every guard.",
+  "words": 2,
+  "start": 475.56,
+  "dur": 0.6
+ },
+ {
+  "n": 248,
+  "chapter": "CHAPTER VIII · The Hospital",
+  "text": "Every hallway.",
+  "words": 2,
+  "start": 476.51,
+  "dur": 0.6
+ },
+ {
+  "n": 249,
+  "chapter": "CHAPTER VIII · The Hospital",
+  "text": "In the operating room, the surgeon raises a scalpel.",
+  "words": 9,
+  "start": 477.46,
+  "dur": 2.5
+ },
+ {
+  "n": 250,
+  "chapter": "CHAPTER VIII · The Hospital",
+  "text": "You kill him.",
+  "words": 3,
+  "start": 480.31,
+  "dur": 0.83
+ },
+ {
+  "n": 251,
+  "chapter": "CHAPTER VIII · The Hospital",
+  "text": "You lift Ellie off the table.",
+  "words": 6,
+  "start": 481.49,
+  "dur": 1.67
+ },
+ {
+  "n": 252,
+  "chapter": "CHAPTER VIII · The Hospital",
+  "text": "And you run.",
+  "words": 3,
+  "start": 483.51,
+  "dur": 0.83
+ },
+ {
+  "n": 253,
+  "chapter": "CHAPTER VIII · The Hospital",
+  "text": "The cracked watch is on your wrist.",
+  "words": 7,
+  "start": 484.69,
+  "dur": 1.94
+ },
+ {
+  "n": 254,
+  "chapter": "CHAPTER VIII · The Hospital",
+  "text": "Twenty years ago, you carried another girl just like this.",
+  "words": 10,
+  "start": 486.98,
+  "dur": 2.78
+ },
+ {
+  "n": 255,
+  "chapter": "CHAPTER VIII · The Hospital",
+  "text": "You didn't save that one.",
+  "words": 5,
+  "start": 490.11,
+  "dur": 1.39
+ },
+ {
+  "n": 256,
+  "chapter": "CHAPTER VIII · The Hospital",
+  "text": "You won't lose this one.",
+  "words": 5,
+  "start": 491.85,
+  "dur": 1.39
+ },
+ {
+  "n": 257,
+  "chapter": "CHAPTER VIII · The Hospital",
+  "text": "In the garage, Marlene blocks your way.",
+  "words": 7,
+  "start": 493.59,
+  "dur": 1.94
+ },
+ {
+  "n": 258,
+  "chapter": "CHAPTER VIII · The Hospital",
+  "text": "She says Ellie would want this.",
+  "words": 6,
+  "start": 495.88,
+  "dur": 1.67
+ },
+ {
+  "n": 259,
+  "chapter": "CHAPTER VIII · The Hospital",
+  "text": "She's probably right.",
+  "words": 3,
+  "start": 497.9,
+  "dur": 0.83
+ },
+ {
+  "n": 260,
+  "chapter": "CHAPTER VIII · The Hospital",
+  "text": "You shoot her anyway.",
+  "words": 4,
+  "start": 499.08,
+  "dur": 1.11
+ },
+ {
+  "n": 261,
+  "chapter": "CHAPTER VIII · The Hospital",
+  "text": "Then you finish it.",
+  "words": 4,
+  "start": 500.54,
+  "dur": 1.11
+ },
+ {
+  "n": 262,
+  "chapter": "CHAPTER VIII · The Hospital",
+  "text": "So no one can ever come after Ellie.",
+  "words": 8,
+  "start": 502.01,
+  "dur": 2.22
+ },
+ {
+  "n": 263,
+  "chapter": "CHAPTER VIII · The Hospital",
+  "text": "On the drive back, Ellie wakes up.",
+  "words": 7,
+  "start": 504.58,
+  "dur": 1.94
+ },
+ {
+  "n": 264,
+  "chapter": "CHAPTER VIII · The Hospital",
+  "text": "You tell her a story.",
+  "words": 5,
+  "start": 506.87,
+  "dur": 1.39
+ },
+ {
+  "n": 265,
+  "chapter": "CHAPTER VIII · The Hospital",
+  "text": "There are dozens of kids like her, you say.",
+  "words": 9,
+  "start": 508.61,
+  "dur": 2.5
+ },
+ {
+  "n": 266,
+  "chapter": "CHAPTER VIII · The Hospital",
+  "text": "Immune.",
+  "words": 1,
+  "start": 511.46,
+  "dur": 0.6
+ },
+ {
+  "n": 267,
+  "chapter": "CHAPTER VIII · The Hospital",
+  "text": "It didn't work.",
+  "words": 3,
+  "start": 512.41,
+  "dur": 0.83
+ },
+ {
+  "n": 268,
+  "chapter": "CHAPTER VIII · The Hospital",
+  "text": "The Fireflies gave up.",
+  "words": 4,
+  "start": 513.59,
+  "dur": 1.11
+ },
+ {
+  "n": 269,
+  "chapter": "CHAPTER VIII · The Hospital",
+  "text": "She asks you to swear it's true.",
+  "words": 7,
+  "start": 515.06,
+  "dur": 1.94
+ },
+ {
+  "n": 270,
+  "chapter": "CHAPTER VIII · The Hospital",
+  "text": "And you look her in the eye.",
+  "words": 7,
+  "start": 517.35,
+  "dur": 1.94
+ },
+ {
+  "n": 271,
+  "chapter": "CHAPTER VIII · The Hospital",
+  "text": "\"I swear.\"",
+  "words": 2,
+  "start": 519.64,
+  "dur": 0.6
+ },
+ {
+  "n": 272,
+  "chapter": "CHAPTER VIII · The Hospital",
+  "text": "Remember those two words.",
+  "words": 4,
+  "start": 520.59,
+  "dur": 1.11
+ },
+ {
+  "n": 273,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "You make it back to Jackson.",
+  "words": 6,
+  "start": 524.76,
+  "dur": 1.67
+ },
+ {
+  "n": 274,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "And for a few years, it almost works.",
+  "words": 8,
+  "start": 526.77,
+  "dur": 2.22
+ },
+ {
+  "n": 275,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "You go on patrols with Tommy.",
+  "words": 6,
+  "start": 529.34,
+  "dur": 1.67
+ },
+ {
+  "n": 276,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "You find Ellie a guitar.",
+  "words": 5,
+  "start": 531.36,
+  "dur": 1.39
+ },
+ {
+  "n": 277,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "You teach her to play.",
+  "words": 5,
+  "start": 533.1,
+  "dur": 1.39
+ },
+ {
+  "n": 278,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "On her birthday, you take her to an old museum.",
+  "words": 10,
+  "start": 534.84,
+  "dur": 2.78
+ },
+ {
+  "n": 279,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "Dinosaurs.",
+  "words": 1,
+  "start": 537.97,
+  "dur": 0.6
+ },
+ {
+  "n": 280,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "A real space capsule.",
+  "words": 4,
+  "start": 538.92,
+  "dur": 1.11
+ },
+ {
+  "n": 281,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "She puts on an astronaut helmet.",
+  "words": 6,
+  "start": 540.38,
+  "dur": 1.67
+ },
+ {
+  "n": 282,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "You've never seen her that happy.",
+  "words": 6,
+  "start": 542.39,
+  "dur": 1.67
+ },
+ {
+  "n": 283,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "But Ellie keeps asking questions.",
+  "words": 5,
+  "start": 544.41,
+  "dur": 1.39
+ },
+ {
+  "n": 284,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "And one day, she sneaks back to the hospital.",
+  "words": 9,
+  "start": 546.15,
+  "dur": 2.5
+ },
+ {
+  "n": 285,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "You follow her there.",
+  "words": 4,
+  "start": 549,
+  "dur": 1.11
+ },
+ {
+  "n": 286,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "She finds the surgeon's recordings.",
+  "words": 5,
+  "start": 550.46,
+  "dur": 1.39
+ },
+ {
+  "n": 287,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "And she makes you tell her the truth.",
+  "words": 8,
+  "start": 552.2,
+  "dur": 2.22
+ },
+ {
+  "n": 288,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "That \"I swear\" was a lie.",
+  "words": 6,
+  "start": 554.77,
+  "dur": 1.67
+ },
+ {
+  "n": 289,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "So you finally tell her what happened.",
+  "words": 7,
+  "start": 556.79,
+  "dur": 1.94
+ },
+ {
+  "n": 290,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "And that if the Lord gave you a second chance,",
+  "words": 10,
+  "start": 559.08,
+  "dur": 2.78
+ },
+ {
+  "n": 291,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "you'd do it all over again.",
+  "words": 6,
+  "start": 562.21,
+  "dur": 1.67
+ },
+ {
+  "n": 292,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "She says her life could have mattered.",
+  "words": 7,
+  "start": 564.23,
+  "dur": 1.94
+ },
+ {
+  "n": 293,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "For two years, she barely speaks to you.",
+  "words": 8,
+  "start": 566.52,
+  "dur": 2.22
+ },
+ {
+  "n": 294,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "Then one night, after a town dance, she finds you on your porch.",
+  "words": 13,
+  "start": 569.09,
+  "dur": 3.61
+ },
+ {
+  "n": 295,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "She can't forgive you.",
+  "words": 4,
+  "start": 573.06,
+  "dur": 1.11
+ },
+ {
+  "n": 296,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "But she'd like to try.",
+  "words": 5,
+  "start": 574.52,
+  "dur": 1.39
+ },
+ {
+  "n": 297,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "That's the last real talk you ever have.",
+  "words": 8,
+  "start": 576.26,
+  "dur": 2.22
+ },
+ {
+  "n": 298,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "The next day, a blizzard.",
+  "words": 5,
+  "start": 578.83,
+  "dur": 1.39
+ },
+ {
+  "n": 299,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "You and Tommy save a stranger from a horde.",
+  "words": 9,
+  "start": 580.57,
+  "dur": 2.5
+ },
+ {
+  "n": 300,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "A young woman named Abby.",
+  "words": 5,
+  "start": 583.42,
+  "dur": 1.39
+ },
+ {
+  "n": 301,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "She takes you to a lodge full of her friends.",
+  "words": 10,
+  "start": 585.16,
+  "dur": 2.78
+ },
+ {
+  "n": 302,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "Tommy tells them your names.",
+  "words": 5,
+  "start": 588.28,
+  "dur": 1.39
+ },
+ {
+  "n": 303,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "That's all she needed.",
+  "words": 4,
+  "start": 590.02,
+  "dur": 1.11
+ },
+ {
+  "n": 304,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "Abby is the surgeon's daughter.",
+  "words": 5,
+  "start": 591.48,
+  "dur": 1.39
+ },
+ {
+  "n": 305,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "The man you killed to save Ellie.",
+  "words": 7,
+  "start": 593.22,
+  "dur": 1.94
+ },
+ {
+  "n": 306,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "She shoots your leg.",
+  "words": 4,
+  "start": 595.52,
+  "dur": 1.11
+ },
+ {
+  "n": 307,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "And she beats you with a golf club.",
+  "words": 8,
+  "start": 596.98,
+  "dur": 2.22
+ },
+ {
+  "n": 308,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "Ellie breaks in, too late.",
+  "words": 5,
+  "start": 599.55,
+  "dur": 1.39
+ },
+ {
+  "n": 309,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "They hold her down and make her watch.",
+  "words": 8,
+  "start": 601.29,
+  "dur": 2.22
+ },
+ {
+  "n": 310,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "You die in front of her.",
+  "words": 6,
+  "start": 603.86,
+  "dur": 1.67
+ },
+ {
+  "n": 311,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "Not even sixty.",
+  "words": 3,
+  "start": 605.88,
+  "dur": 0.83
+ },
+ {
+  "n": 312,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "Twenty-five years after Sarah.",
+  "words": 4,
+  "start": 607.06,
+  "dur": 1.11
+ },
+ {
+  "n": 313,
+  "chapter": "CHAPTER IX · Jackson",
+  "text": "And Ellie spends the next year hunting every one of them.",
+  "words": 11,
+  "start": 608.52,
+  "dur": 3.06
+ },
+ {
+  "n": 314,
+  "chapter": "OUTRO",
+  "text": "In the games, you were voiced by Troy Baker.",
+  "words": 9,
+  "start": 614.63,
+  "dur": 2.5
+ },
+ {
+  "n": 315,
+  "chapter": "OUTRO",
+  "text": "In the TV show, Pedro Pascal plays you.",
+  "words": 8,
+  "start": 617.48,
+  "dur": 2.22
+ },
+ {
+  "n": 316,
+  "chapter": "OUTRO",
+  "text": "And Troy Baker shows up anyway.",
+  "words": 6,
+  "start": 620.05,
+  "dur": 1.67
+ },
+ {
+  "n": 317,
+  "chapter": "OUTRO",
+  "text": "As James, one of David's men.",
+  "words": 6,
+  "start": 622.07,
+  "dur": 1.67
+ },
+ {
+  "n": 318,
+  "chapter": "OUTRO",
+  "text": "Twenty years of losing everyone.",
+  "words": 5,
+  "start": 624.08,
+  "dur": 1.39
+ },
+ {
+  "n": 319,
+  "chapter": "OUTRO",
+  "text": "Then one girl.",
+  "words": 3,
+  "start": 625.82,
+  "dur": 0.83
+ },
+ {
+  "n": 320,
+  "chapter": "OUTRO",
+  "text": "And one lie to keep her.",
+  "words": 6,
+  "start": 627.01,
+  "dur": 1.67
+ },
+ {
+  "n": 321,
+  "chapter": "OUTRO",
+  "text": "So be honest.",
+  "words": 3,
+  "start": 629.02,
+  "dur": 0.83
+ },
+ {
+  "n": 322,
+  "chapter": "OUTRO",
+  "text": "Would you have saved her?",
+  "words": 5,
+  "start": 630.21,
+  "dur": 1.39
+ },
+ {
+  "n": 323,
+  "chapter": "OUTRO",
+  "text": "Or let the world have its cure?",
+  "words": 7,
+  "start": 631.94,
+  "dur": 1.94
+ },
+ {
+  "n": 324,
+  "chapter": "OUTRO",
+  "text": "And whose life should we live next?",
+  "words": 7,
+  "start": 634.24,
+  "dur": 1.94
+ },
+ {
+  "n": 325,
+  "chapter": "OUTRO",
+  "text": "Tell me in the comments, here on [CHANNEL NAME].",
+  "words": 9,
+  "start": 636.53,
+  "dur": 2.5
+ }
+]

@@ -1,0 +1,208 @@
+# Joel Miller shot plan v2 (merged to the reference rhythm: ~17 cuts/min, median ~3 s, a few long holds).
+# sentences | location | framing | cast + action | in-frame text / props | camera | out
+# "out" = transition after the shot: cut (default) · flash · dip · whip · CHAPTER (impact > flash > black > card).
+# "then" inside a shot = a change inside the same shot (pose, step zoom, prop animation), not a cut.
+# Violence is never shown on a body: cut away on the action, show light, shadow, sound.
+# All text is drawn in code. Corner tags (place · year) use our own small sans style.
+
+# ---------- HOOK (calm: 3 shots) ----------
+1 | hook-overpass | WIDE | Joel 2033 back to camera on a broken overpass, ruined city at sunset | - | slow push in | cut
+2-3 | route-map | INSERT | Joel's hand drags a finger west across an old paper map | BOSTON · SALT LAKE CITY, red route line draws on "cross America" | drift right | cut
+4-6 | hospital-corridor | WIDE | silhouette of Joel carrying Ellie towards camera, red exit light; then a step in to his face as he looks up | - | slow push, step in on "One choice" | flash
+
+# ---------- PROLOGUE · Austin ----------
+7-10 | austin-street | WIDE | kid Joel on a sunny suburban sidewalk; then three step zooms on "No gun / No beard / No scars" ending on his eyes | tag AUSTIN, TEXAS · 1991 | step zoom x3 | cut
+11-12 | photo-album | INSERT | old photo album, empty photo slots marked "?" | album page | push in | cut
+13-15 | austin-street | WIDE | kid Joel walks; kid Tommy runs in behind and copies his walk | label TOMMY | track right (street scrolls) | cut
+16-17 | austin-yard | WIDE | the boys push back a bigger kid; then a baseball smashes a window and they run | broken window | hold, whip on "trouble" | whip
+18 | austin-yard | WIDE | the boys' shadows on a wall grow into two grown men's shadows | - | slow push | cut
+19-22 | hospital-ward-2001 | MEDIUM | young Joel holds a newborn; then the baby's hand grabs his finger | tag 2001 · AGE 20, label SARAH | slow push | cut
+23 | miller-house | INSERT | framed photo: Joel and baby, the other side of the photo torn away | photo frame | push in | cut
+24 | miller-house-ext | WIDE | small suburban house; Joel and little Sarah on the porch steps | tag AUSTIN · 2006 | drift left | cut
+25-27 | construction-site | WIDE | Joel on scaffolding in a hard hat; the sun races across the sky; a pay stub slides into the corner | PAY $412.60 | pan right | cut
+28 | miller-house-ext | WIDE | Joel's truck pulls in under the street light, night | clock 11:40 PM | hold | cut
+29 | soccer-field | WIDE | kids' soccer game, one empty seat on the bleachers | DAD sign on the empty seat | drift right | cut
+30 | miller-house | INSERT | plate under foil on the counter | note: DINNER'S IN THE FRIDGE ♥ S | push in | cut
+31-33 | miller-house | WIDE | Sarah at the window looking out; then asleep on the couch as headlights sweep the room | - | slow push | CHAPTER
+
+# ---------- CHAPTER I · Your Birthday ----------
+34-35 | miller-house | INSERT | kitchen calendar, then tilt down to a cupcake with a candle | SEPTEMBER 2013, 26 circled "DAD'S BIRTHDAY", candle "32" | tilt down | cut
+36-37 | miller-house | WIDE | Joel 2013 comes in the front door; Sarah half asleep on the couch, TV glow (ANCHOR) | clock 11:52 PM | slow push | cut
+38 | miller-house | MEDIUM | Sarah holds up a small wrapped box | - | hold | cut
+39 | miller-house | INSERT | box opens: a new watch | - | push in | cut
+40-41 | miller-house | MEDIUM | Sarah talks, points at his old broken watch; Joel clicks the new one on his wrist | old watch on table | hold | cut
+42-43 | miller-house | WIDE | both on the couch; Sarah falls asleep on his shoulder, Joel smiles | TV menu | hold, Sarah leans | dip
+44-46 | miller-house | CLOSE | phone buzzing on the counter, then Joel answering in the dark kitchen, worried | screen TOMMY · 2:13 AM | shake, then push in | cut
+47-48 | tv-news | INSERT | TV news screen, crowd silhouettes running | BREAKING · HOSPITALS OVERWHELMED | push in | cut
+49-51 | diagram | INSERT | drawn diagram: ant > arrow > human; then a brain outline as fungus threads cover it | CORDYCEPS | hold, lines draw on | cut
+52 | miller-kitchen | WIDE | back door glass smashes; a runner (the neighbour) bursts in | - | shake | flash
+53-54 | miller-kitchen | MEDIUM | Joel fires (muzzle flash fills the frame); then his shaking hand lowers the gun, body out of frame | - | hold | cut
+55-56 | truck-cab | MEDIUM | Tommy driving, Sarah in the middle, Joel at the window | - | handheld shake | cut
+57 | burning-town | WIDE | through the windshield: houses burning | - | push (driving) | cut
+58 | burning-town | MEDIUM | a family waving for help slides past the side window | - | track left | cut
+59-60 | truck-cab | MEDIUM | Joel tells Tommy to keep driving; Sarah looks back | - | hold | cut
+61 | burning-town | WIDE | a car slams into the truck | - | whip | flash
+62-63 | burning-town | WIDE | Sarah on the road holding her leg; Joel lifts her and runs through burning streets | - | track right (street scrolls) | cut
+64-65 | highway-edge | WIDE | a soldier in a gas mask steps out, flashlight; his helmet radio blinks | - | slow push | cut
+66 | highway-edge | WIDE | soldier silhouette, two muzzle flashes | - | hold | flash
+67-70 | highway-edge | WIDE | Sarah on the grass, Joel kneeling over her, begging; ash starts to fall; long hold | - | very slow push in | dip
+71-74 | insert-watch | EXTREME CLOSE | the watch on Joel's wrist; a crack runs across the glass; ash settles on it | crack draws on | slow push | CHAPTER
+
+# ---------- CHAPTER II · Twenty Years ----------
+75-77 | ruined-city | WIDE | watch hands spin fast and dissolve into an overgrown, empty city | year counter 2013 > 2033 | slow pan right | cut
+78 | route-map | INSERT | map of America; red infection spreads | OVER HALF counter | push in | cut
+79-80 | ruined-city | MEDIUM | a runner sprints across the street | label RUNNER · STAGE 1 | track left | cut
+81-82 | ruined-city | MEDIUM | a clicker, sound rings pulse from its head; then a bite icon pulses in the corner | label CLICKER · STAGE 3 | hold | cut
+83-84 | qz-wall | WIDE | huge grey walls, watchtowers, searchlights; gate sign | BOSTON QUARANTINE ZONE · tag BOSTON · 2033 | tilt down | cut
+85-87 | qz-street | WIDE | grey street; a ration card slides into the corner; far away, soldiers in a row by a wall (silhouettes) | RATION CARD · ZONE B | drift right | cut
+88-89 | qz-street | MEDIUM | Joel 2033 walks past an unfinished, rusting building frame and glances up | label JOEL · 52 | track right | cut
+90 | hideout | WIDE | Joel loading a crate in the hideout (ANCHOR) | - | slow push | cut
+91-93 | hideout | INSERT | the table: guns, then pills, then cash slide in | - | punch in x3 | cut
+94-95 | hideout | WIDE | Tess walks in and counts the cash faster than Joel, smirk | label TESS | hold | cut
+96 | hideout | MEDIUM | two-shot across the table, Joel's half smile | - | slow push | cut
+97-98 | hideout | INSERT | old photo of Tommy pinned to the wall; it slips and falls face down | - | tilt down | cut
+99 | qz-street | INSERT | stencil on a wall: a firefly symbol | FIREFLIES | push in | cut
+100-102 | hideout | WIDE | Joel alone at the window, night; a drawer with Sarah's photo face down slides shut | - | hold | cut
+103-104 | insert-watch | CLOSE | Joel's wrist: the cracked watch | - | push in | CHAPTER
+
+# ---------- CHAPTER III · Cargo ----------
+105-106 | warehouse | WIDE | Robert counting crates at the docks; Joel and Tess walk in | label ROBERT | hold | cut
+107 | warehouse | WIDE | Robert cornered; their shadows on the wall; cut on the shot | - | hold | flash
+108-110 | firefly-den | WIDE | Marlene steps out of the shadows, hand on a bandaged side, firefly pendant | label MARLENE | slow push | cut
+111-112 | route-map | INSERT | a box icon slides out past the city wall; cash doubles | x2 count-up | drift | cut
+113-116 | firefly-den | WIDE | a door opens: Ellie on a crate, arms crossed, talking back | tag AGE 14, label ELLIE | push in | cut
+117-118 | firefly-den | INSERT | shipping tag on Ellie's backpack; a CARGO stamp slams onto it | CARGO | punch in | cut
+119 | checkpoint | WIDE | night patrol; flashlights hit the three of them | - | hold | cut
+120 | checkpoint | INSERT | scanner screen counting | SCANNING... | push in | cut
+121 | checkpoint | CLOSE | Ellie's sleeve pushed back: a bite on her forearm | - | push in | cut
+122-123 | diagram | INSERT | two bars on paper | OTHERS 2 DAYS · ELLIE 3 WEEKS+ | bars grow | cut
+124-125 | checkpoint | CLOSE | Ellie, chin up | label IMMUNE | hold | cut
+126 | diagram | INSERT | a glass vial | CURE? | push in | cut
+127 | route-map | INSERT | route line draws to the old Capitol | - | drift | cut
+128 | capitol | WIDE | grand ruined hall; covered shapes on the floor, no bodies seen | - | slow pan | cut
+129-130 | capitol | CLOSE | Tess pulls down her collar: a bite; Joel's face falls | - | push in | cut
+131-132 | capitol | WIDE | flashlights sweep the tall windows; Tess sits at a desk, revolver ready | - | hold | cut
+133 | capitol | CLOSE | Tess, grit | - | slow push | cut
+134 | capitol | WIDE | Joel and Ellie run down a back corridor; gunfire flashes behind them | - | track | CHAPTER
+
+# ---------- CHAPTER IV · The Road ----------
+135 | route-map | INSERT | red line draws west from Boston | LINCOLN | drift | cut
+136-137 | lincoln-town | WIDE | dead town: wire, cans on strings; Bill steps out with a shotgun, squinting | label BILL | hold | cut
+138 | lincoln-town | INSERT | tripwire and bottles | - | track right | cut
+139-140 | lincoln-town | MEDIUM | Bill argues, then shrugs | - | hold | cut
+141-142 | lincoln-town | WIDE | a rope's shadow on a wall, Bill looks away; a letter on the table | FRANK | hold | cut
+143 | lincoln-town | MEDIUM | Bill tosses truck keys to Joel | - | hold | cut
+144-145 | pittsburgh | WIDE | through the windshield: a man waving in the road; the windshield cracks | tag PITTSBURGH | push (driving) | flash
+146-147 | pittsburgh | WIDE | hunters on the rooftops; a pile of travellers' backpacks | label HUNTERS | tilt up | cut
+148 | pittsburgh | WIDE | Joel fighting, silhouettes against a burning car | - | shake | flash
+149-150 | pittsburgh | MEDIUM | Henry and Sam step out of an alley | labels HENRY · SAM | hold | cut
+151-153 | hotel-room | WIDE | four of them around a candle; Sam and Ellie laugh over a comic book; long hold | - | very slow push | dip
+154 | hotel-room | MEDIUM | morning: Sam on the bed with his back turned; a bite shows on his arm | - | push in | cut
+155 | hotel-room | WIDE | Sam's silhouette jerks; Ellie screams | - | shake | flash
+156-157 | hotel-room | WIDE | the window: two flashes, then an empty doorway | - | hold | dip
+158-159 | hotel-room | CLOSE | Ellie, shocked; then Joel, sad | - | hold | cut
+160-161 | graves | WIDE | Joel and Ellie by two stone piles on a hill | - | slow pull out | CHAPTER
+
+# ---------- CHAPTER V · Brothers ----------
+162 | fall-road | WIDE | the two on horseback, orange trees | tag FALL 2033 | track right | cut
+163-164 | jackson-dam | WIDE | Tommy on the dam walkway; the brothers hug | label TOMMY · 48 | push in | cut
+165 | jackson-dam | MEDIUM | Maria walks up | label MARIA | hold | cut
+166 | jackson-town | WIDE | the town behind wooden walls, lights on | tag JACKSON, WYOMING | pan right | cut
+167-169 | jackson-town | INSERT | a light bulb switches on; horses; kids playing | - | punch in x3 | cut
+170 | jackson-town | WIDE | the town gate | - | pull out | cut
+171-172 | jackson-dam | CLOSE | Tommy holds out a photo of Sarah; Joel looks away | - | hold | cut
+173-175 | jackson-dam | MEDIUM | Joel and Tommy at a table with a map; Joel stands up | - | hold | cut
+176 | jackson-dam | MEDIUM | Ellie listening behind a door | - | push in | cut
+177 | fall-road | WIDE | a horse gallops away into the trees | - | track left | cut
+178-179 | ranch-house | WIDE | Ellie shouting at Joel in an empty room | - | push in | cut
+180-181 | ranch-house | CLOSE | Joel, hard; Ellie turns away | - | hold | cut
+182-183 | ranch-house | WIDE | Tommy saddles a horse; Joel watches Ellie through the window | - | push in | cut
+184 | ranch-house | MEDIUM | Joel takes the reins from Tommy; Ellie's small smile | - | hold | CHAPTER
+
+# ---------- CHAPTER VI · Winter ----------
+185-187 | university | WIDE | empty autumn campus; an empty lab with the firefly symbol crossed out | tag COLORADO | slow pan | cut
+188 | university | WIDE | bandits' silhouettes on a balcony | - | hold | cut
+189 | university | WIDE | Joel falls | - | whip tilt down | flash
+190 | university | CLOSE | Joel's face in pain, red glow, a bar's shadow (no wound shown) | - | shake | cut
+191-192 | university | WIDE | Ellie pushes Joel up onto the horse in the rain; everything goes dark | - | hold | dip
+193-195 | winter-cabin | WIDE | Joel on a mattress by the fire, fever; Ellie in the doorway with a rifle (ANCHOR) | tag WINTER | slow push | cut
+196-197 | snow-forest | WIDE | Ellie hunting alone; a deer silhouette drops after a rifle flash | - | track right | flash
+198-199 | snow-forest | WIDE | two men walk out of the trees | label DAVID | hold | cut
+200-202 | snow-forest | MEDIUM | David, calm, hands open; a medicine bottle passes to Ellie | - | slow push | cut
+203 | snow-forest | CLOSE | David's smile; the light turns cold | - | slow push | cut
+204 | winter-cabin | WIDE | Joel staggers up holding his side | - | hold | cut
+205-207 | basement | WIDE | two of David's men tied to chairs, one swinging bulb, Joel over them; darkness | - | hold | dip
+208 | restaurant | WIDE | a burning restaurant in the snow, night | - | push in | cut
+209-210 | restaurant | WIDE | Ellie's silhouette against the fire, machete raised again and again (no body shown) | - | hold | flash
+211-212 | restaurant | WIDE | Joel pulls her away and holds her | - | slow push | cut
+213 | restaurant | CLOSE | Joel's face, gentle | - | hold | cut
+214 | miller-house | INSERT | a frozen frame of Sarah on the couch, tinted | - | hold | CHAPTER
+
+# ---------- CHAPTER VII · Giraffes ----------
+215-218 | spring-field | WIDE | green fields; Joel walks on his own, Ellie behind with her eyes on the ground | tag SPRING 2034 | track right | cut
+219-220 | salt-lake | WIDE | ruined Salt Lake City; Ellie climbs ahead and stops | tag SALT LAKE CITY | track right | cut
+221-222 | salt-lake | WIDE | a herd of giraffes walking through the ruins; Ellie strokes one, smiling; long hold | - | slow pan right | cut
+223-227 | salt-lake | MEDIUM | Joel and Ellie on a rooftop; a dotted route back to Jackson draws in the sky like a map | - | very slow push | cut
+228-230 | salt-lake | CLOSE | Ellie, determined; then the two walk towards a far hospital | - | pull out | cut
+231-232 | flooded-tunnel | WIDE | water drags Ellie under; Joel pulls her up | - | shake | cut
+233 | flooded-tunnel | CLOSE | Ellie limp, not breathing | - | slow push | cut
+234 | flooded-tunnel | CLOSE | a flashlight hits Joel's face; a rifle butt; black | - | shake | CHAPTER
+
+# ---------- CHAPTER VIII · The Hospital ----------
+235-237 | hospital-room | CLOSE | Joel wakes, blurry; focus pulls to a guard and Marlene in the door | label FIREFLIES | focus pull | cut
+238 | operating-room | WIDE | through glass: Ellie on the table, staff preparing | - | slow push | cut
+239-240 | diagram | INSERT | brain outline with fungus; a dotted cut line draws | - | push in | cut
+241 | operating-room | CLOSE | Ellie asleep, monitor line beeping | - | hold | cut
+242-243 | hospital-room | CLOSE | Marlene, sorry but set | - | hold | cut
+244 | operating-room | INSERT | Ellie's sneakers on the floor under the table | - | push in | cut
+245 | hospital-room | CLOSE | Joel, sound goes dull, edges darken | - | slow push | cut
+246-247 | hospital-corridor | WIDE | Joel fighting down a corridor; a guard's silhouette drops | - | shake | flash
+248 | hospital-corridor | WIDE | long corridor, Joel running | - | track right | cut
+249 | operating-room | WIDE | the surgeon raises a scalpel, nurses behind | label THE SURGEON | push in | cut
+250 | operating-room | WIDE | cut on the shot | - | hold | flash
+251-252 | hospital-corridor | WIDE | Joel lifts Ellie off the table and runs | - | track right | cut
+253 | insert-watch | CLOSE | the cracked watch on the wrist under Ellie's back | - | push in | cut
+254 | split | WIDE | split screen: 2013 Joel carrying Sarah (fire) / 2034 Joel carrying Ellie | 2013 · 2034 | hold | cut
+255-256 | hospital-corridor | CLOSE | Joel, grit | - | slow push | cut
+257-259 | parking-garage | WIDE | Marlene steps out from a pillar, pistol, pleading | - | hold | cut
+260 | parking-garage | WIDE | muzzle flash; Marlene drops out of frame | - | hold | flash
+261-262 | parking-garage | CLOSE | Joel's face, cold | - | hold | cut
+263-264 | car-night | MEDIUM | Ellie wakes in the back seat; Joel driving | - | hold | cut
+265-268 | route-map | INSERT | dozens of dots appear across the map; then go out one by one | - | push in | cut
+269-270 | car-night | CLOSE | Ellie asks through the mirror; Joel looks back | - | push in | cut
+271 | car-night | EXTREME CLOSE | Joel's eyes | I SWEAR. (serif) | hold | cut
+272 | car-night | WIDE | the car drives off into the dark | - | slow pull out | CHAPTER
+
+# ---------- CHAPTER IX · Jackson ----------
+273-274 | jackson-town | WIDE | Jackson; seasons change on the same view | tag JACKSON · 2034, year counter | hold | cut
+275 | snow-trail | WIDE | Joel and Tommy on patrol on horseback | - | track right | cut
+276-277 | porch | MEDIUM | Joel hands Ellie a guitar and shows her a chord (ANCHOR: the porch) | - | slow push | cut
+278-279 | museum | WIDE | an old museum; a dinosaur skeleton hall with two tiny figures | tag ELLIE'S BIRTHDAY | tilt up | cut
+280-281 | museum | WIDE | a space capsule; Ellie puts on an astronaut helmet | - | push in | cut
+282 | museum | CLOSE | Joel watching, half smile | - | slow push | cut
+283 | porch | MEDIUM | Ellie alone on the porch, thinking | - | hold | cut
+284-285 | jackson-town | WIDE | Ellie rides out of the gate at night; Joel follows | - | track left | cut
+286 | hospital-room | INSERT | a tape recorder in a ruined room | - | push in | cut
+287 | hospital-room | WIDE | Ellie faces Joel in the ruins | - | hold | cut
+288 | diagram | INSERT | the words I SWEAR. crack and crumble | - | hold | cut
+289-291 | hospital-room | CLOSE | Joel tells her, steady | - | slow push | cut
+292 | hospital-room | CLOSE | Ellie, in tears | - | hold | cut
+293 | porch | WIDE | the porch, empty chair; calendar pages blow past | 2 YEARS | hold | cut
+294-297 | porch | WIDE | night, string lights from a dance far off; Ellie walks up the steps and sits beside him; long hold | - | very slow push | dip
+298-299 | blizzard | WIDE | blizzard over the hills; Joel and Tommy pull a stranger onto a horse, infected shapes in the snow | - | track left | cut
+300 | blizzard | CLOSE | Abby | label ABBY | hold | cut
+301-302 | lodge | WIDE | a lodge full of strangers around a fire; Tommy talking, friendly | - | slow push | cut
+303 | lodge | CLOSE | Abby's eyes narrow | - | push in | cut
+304-305 | lodge | INSERT | a photo in Abby's hand: a man in surgical scrubs | - | push in | cut
+306 | lodge | WIDE | a shotgun flash from off screen; Joel falls out of frame | - | shake | flash
+307 | lodge | WIDE | the shadow of a raised golf club on the wall; cut before it lands | - | hold | flash
+308-309 | lodge | WIDE | Ellie bursts through the door and is held down, screaming | - | shake | cut
+310 | insert-watch | INSERT | Joel's hand on the floorboards, the cracked watch | - | slow push | dip
+311-312 | blizzard | WIDE | the lodge outside, quiet snow; the old photo of Joel and Sarah fades over it | - | hold | cut
+313 | blizzard | WIDE | Ellie walks into the snow with a backpack | - | slow pull out | CHAPTER
+
+# ---------- OUTRO ----------
+314 | studio | INSERT | studio microphone with a name card | TROY BAKER · VOICE OF JOEL (GAMES) | push in | cut
+315-317 | studio | INSERT | an old TV showing our Joel; then a winter camp scene with a label on one man | PEDRO PASCAL · HBO SERIES (2023), then JAMES · TROY BAKER | push in | cut
+318-320 | insert-watch | INSERT | the cracked watch; Ellie's silhouette with a giraffe; the words I SWEAR. | - | hold, quick changes | cut
+321-325 | end-card | WIDE | end card: the route map pinned to a wall; the question changes | WOULD YOU HAVE SAVED HER? then WHOSE LIFE IS NEXT? · subscribe | slow push | dip

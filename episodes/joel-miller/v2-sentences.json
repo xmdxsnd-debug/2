@@ -1,0 +1,488 @@
+[
+ {
+  "n": 1,
+  "para": 0,
+  "text": "If you were born as Joel Miller, you'd lose your daughter on your birthday.",
+  "start": 0,
+  "end": 3.22,
+  "words": 14,
+  "chapter": "HOOK"
+ },
+ {
+  "n": 2,
+  "para": 0,
+  "text": "Then spend twenty years smuggling guns behind military walls.",
+  "start": 3.5,
+  "end": 6.68,
+  "words": 9,
+  "chapter": "HOOK"
+ },
+ {
+  "n": 3,
+  "para": 0,
+  "text": "Then cross America with a girl who might save the human race.",
+  "start": 6.96,
+  "end": 9.84,
+  "words": 12,
+  "chapter": "HOOK"
+ },
+ {
+  "n": 4,
+  "para": 0,
+  "text": "And what finally kills you?",
+  "start": 10.28,
+  "end": 11.46,
+  "words": 5,
+  "chapter": "HOOK"
+ },
+ {
+  "n": 5,
+  "para": 0,
+  "text": "Not the infected.",
+  "start": 11.74,
+  "end": 12.48,
+  "words": 3,
+  "chapter": "HOOK"
+ },
+ {
+  "n": 6,
+  "para": 0,
+  "text": "One choice you made for her.",
+  "start": 12.98,
+  "end": 14.3,
+  "words": 6,
+  "chapter": "HOOK"
+ },
+ {
+  "n": 7,
+  "para": 1,
+  "text": "But first, you're just a kid in Austin, Texas.",
+  "start": 17.32,
+  "end": 19.62,
+  "words": 9,
+  "chapter": "PROLOGUE · Austin"
+ },
+ {
+  "n": 8,
+  "para": 1,
+  "text": "No gun.",
+  "start": 20.3,
+  "end": 20.84,
+  "words": 2,
+  "chapter": "PROLOGUE · Austin"
+ },
+ {
+  "n": 9,
+  "para": 1,
+  "text": "No beard.",
+  "start": 21.16,
+  "end": 21.72,
+  "words": 2,
+  "chapter": "PROLOGUE · Austin"
+ },
+ {
+  "n": 10,
+  "para": 1,
+  "text": "No scars.",
+  "start": 22.06,
+  "end": 22.7,
+  "words": 2,
+  "chapter": "PROLOGUE · Austin"
+ },
+ {
+  "n": 11,
+  "para": 1,
+  "text": "The games never show your childhood.",
+  "start": 23.22,
+  "end": 24.86,
+  "words": 6,
+  "chapter": "PROLOGUE · Austin"
+ },
+ {
+  "n": 12,
+  "para": 1,
+  "text": "So here's what we can piece together.",
+  "start": 25.42,
+  "end": 26.74,
+  "words": 7,
+  "chapter": "PROLOGUE · Austin"
+ },
+ {
+  "n": 13,
+  "para": 1,
+  "text": "You grow up with a little brother.",
+  "start": 27.24,
+  "end": 28.46,
+  "words": 7,
+  "chapter": "PROLOGUE · Austin"
+ },
+ {
+  "n": 14,
+  "para": 1,
+  "text": "His name is Tommy.",
+  "start": 28.88,
+  "end": 29.74,
+  "words": 4,
+  "chapter": "PROLOGUE · Austin"
+ },
+ {
+  "n": 15,
+  "para": 1,
+  "text": "He follows you everywhere.",
+  "start": 30.18,
+  "end": 31.3,
+  "words": 4,
+  "chapter": "PROLOGUE · Austin"
+ },
+ {
+  "n": 16,
+  "para": 1,
+  "text": "Into fights.",
+  "start": 31.78,
+  "end": 32.3,
+  "words": 2,
+  "chapter": "PROLOGUE · Austin"
+ },
+ {
+  "n": 17,
+  "para": 1,
+  "text": "Into trouble.",
+  "start": 32.8,
+  "end": 33.3,
+  "words": 2,
+  "chapter": "PROLOGUE · Austin"
+ },
+ {
+  "n": 18,
+  "para": 1,
+  "text": "You're barely twenty when you become a dad.",
+  "start": 33.76,
+  "end": 35.5,
+  "words": 8,
+  "chapter": "PROLOGUE · Austin"
+ },
+ {
+  "n": 19,
+  "para": 1,
+  "text": "A daughter.",
+  "start": 35.88,
+  "end": 36.38,
+  "words": 2,
+  "chapter": "PROLOGUE · Austin"
+ },
+ {
+  "n": 20,
+  "para": 1,
+  "text": "Sarah.",
+  "start": 36.76,
+  "end": 37.1,
+  "words": 1,
+  "chapter": "PROLOGUE · Austin"
+ },
+ {
+  "n": 21,
+  "para": 1,
+  "text": "It's just the two of you.",
+  "start": 37.6,
+  "end": 38.76,
+  "words": 6,
+  "chapter": "PROLOGUE · Austin"
+ },
+ {
+  "n": 22,
+  "para": 1,
+  "text": "You work construction.",
+  "start": 39.04,
+  "end": 40,
+  "words": 3,
+  "chapter": "PROLOGUE · Austin"
+ },
+ {
+  "n": 23,
+  "para": 1,
+  "text": "Long days.",
+  "start": 40.76,
+  "end": 41.4,
+  "words": 2,
+  "chapter": "PROLOGUE · Austin"
+ },
+ {
+  "n": 24,
+  "para": 1,
+  "text": "Small money.",
+  "start": 41.86,
+  "end": 42.34,
+  "words": 2,
+  "chapter": "PROLOGUE · Austin"
+ },
+ {
+  "n": 25,
+  "para": 1,
+  "text": "You miss her games.",
+  "start": 42.66,
+  "end": 43.5,
+  "words": 4,
+  "chapter": "PROLOGUE · Austin"
+ },
+ {
+  "n": 26,
+  "para": 1,
+  "text": "You miss dinners.",
+  "start": 43.88,
+  "end": 44.44,
+  "words": 3,
+  "chapter": "PROLOGUE · Austin"
+ },
+ {
+  "n": 27,
+  "para": 1,
+  "text": "But every night, she waits up for you.",
+  "start": 44.84,
+  "end": 46.82,
+  "words": 8,
+  "chapter": "PROLOGUE · Austin"
+ },
+ {
+  "n": 28,
+  "para": 2,
+  "text": "September, 2013.",
+  "start": 50.12,
+  "end": 51.16,
+  "words": 2,
+  "chapter": "CHAPTER I · Your Birthday"
+ },
+ {
+  "n": 29,
+  "para": 2,
+  "text": "You turn thirty-two.",
+  "start": 51.88,
+  "end": 52.84,
+  "words": 3,
+  "chapter": "CHAPTER I · Your Birthday"
+ },
+ {
+  "n": 30,
+  "para": 2,
+  "text": "You come home late, again.",
+  "start": 53.36,
+  "end": 54.84,
+  "words": 5,
+  "chapter": "CHAPTER I · Your Birthday"
+ },
+ {
+  "n": 31,
+  "para": 2,
+  "text": "Sarah is half asleep on the couch.",
+  "start": 55.54,
+  "end": 57.02,
+  "words": 7,
+  "chapter": "CHAPTER I · Your Birthday"
+ },
+ {
+  "n": 32,
+  "para": 2,
+  "text": "She's been saving up for a present.",
+  "start": 57.56,
+  "end": 58.96,
+  "words": 7,
+  "chapter": "CHAPTER I · Your Birthday"
+ },
+ {
+  "n": 33,
+  "para": 2,
+  "text": "A watch.",
+  "start": 59.4,
+  "end": 59.88,
+  "words": 2,
+  "chapter": "CHAPTER I · Your Birthday"
+ },
+ {
+  "n": 34,
+  "para": 2,
+  "text": "Your old one broke, she says.",
+  "start": 60.36,
+  "end": 61.9,
+  "words": 6,
+  "chapter": "CHAPTER I · Your Birthday"
+ },
+ {
+  "n": 35,
+  "para": 2,
+  "text": "You put it on.",
+  "start": 62.36,
+  "end": 63.06,
+  "words": 4,
+  "chapter": "CHAPTER I · Your Birthday"
+ },
+ {
+  "n": 36,
+  "para": 2,
+  "text": "You promise her a movie night.",
+  "start": 63.58,
+  "end": 64.86,
+  "words": 6,
+  "chapter": "CHAPTER I · Your Birthday"
+ },
+ {
+  "n": 37,
+  "para": 2,
+  "text": "She falls asleep before it starts.",
+  "start": 65.08,
+  "end": 66.62,
+  "words": 6,
+  "chapter": "CHAPTER I · Your Birthday"
+ },
+ {
+  "n": 38,
+  "para": 3,
+  "text": "A few hours later, the phone rings.",
+  "start": 66.9,
+  "end": 69.12,
+  "words": 7,
+  "chapter": "CHAPTER I · Your Birthday"
+ },
+ {
+  "n": 39,
+  "para": 3,
+  "text": "It's Tommy, shouting.",
+  "start": 69.54,
+  "end": 70.58,
+  "words": 3,
+  "chapter": "CHAPTER I · Your Birthday"
+ },
+ {
+  "n": 40,
+  "para": 3,
+  "text": "Something about the neighbours.",
+  "start": 71.18,
+  "end": 72.1,
+  "words": 4,
+  "chapter": "CHAPTER I · Your Birthday"
+ },
+ {
+  "n": 41,
+  "para": 3,
+  "text": "On TV, the hospitals are full.",
+  "start": 72.66,
+  "end": 74.42,
+  "words": 6,
+  "chapter": "CHAPTER I · Your Birthday"
+ },
+ {
+  "n": 42,
+  "para": 3,
+  "text": "People are attacking people.",
+  "start": 74.9,
+  "end": 76.12,
+  "words": 4,
+  "chapter": "CHAPTER I · Your Birthday"
+ },
+ {
+  "n": 43,
+  "para": 3,
+  "text": "A fungus called Cordyceps has jumped from insects to humans.",
+  "start": 76.5,
+  "end": 79.96,
+  "words": 10,
+  "chapter": "CHAPTER I · Your Birthday"
+ },
+ {
+  "n": 44,
+  "para": 3,
+  "text": "It grows inside the brain.",
+  "start": 80.44,
+  "end": 81.72,
+  "words": 5,
+  "chapter": "CHAPTER I · Your Birthday"
+ },
+ {
+  "n": 45,
+  "para": 3,
+  "text": "And it takes over.",
+  "start": 82.32,
+  "end": 83.22,
+  "words": 4,
+  "chapter": "CHAPTER I · Your Birthday"
+ },
+ {
+  "n": 46,
+  "para": 4,
+  "text": "Your neighbour smashes through the back door.",
+  "start": 83.9,
+  "end": 85.56,
+  "words": 7,
+  "chapter": "CHAPTER I · Your Birthday"
+ },
+ {
+  "n": 47,
+  "para": 4,
+  "text": "You shoot him.",
+  "start": 86.04,
+  "end": 86.76,
+  "words": 3,
+  "chapter": "CHAPTER I · Your Birthday"
+ },
+ {
+  "n": 48,
+  "para": 4,
+  "text": "The first man you've ever killed.",
+  "start": 87.12,
+  "end": 88.48,
+  "words": 6,
+  "chapter": "CHAPTER I · Your Birthday"
+ },
+ {
+  "n": 49,
+  "para": 4,
+  "text": "Tommy pulls up in his truck.",
+  "start": 89.14,
+  "end": 90.18,
+  "words": 6,
+  "chapter": "CHAPTER I · Your Birthday"
+ },
+ {
+  "n": 50,
+  "para": 4,
+  "text": "The three of you drive into chaos.",
+  "start": 90.6,
+  "end": 92.06,
+  "words": 7,
+  "chapter": "CHAPTER I · Your Birthday"
+ },
+ {
+  "n": 51,
+  "para": 4,
+  "text": "The town is on fire.",
+  "start": 92.6,
+  "end": 93.66,
+  "words": 5,
+  "chapter": "CHAPTER I · Your Birthday"
+ },
+ {
+  "n": 52,
+  "para": 4,
+  "text": "A family waves for help on the side of the road.",
+  "start": 94.06,
+  "end": 96.2,
+  "words": 11,
+  "chapter": "CHAPTER I · Your Birthday"
+ },
+ {
+  "n": 53,
+  "para": 4,
+  "text": "You tell Tommy not to stop.",
+  "start": 96.62,
+  "end": 97.98,
+  "words": 6,
+  "chapter": "CHAPTER I · Your Birthday"
+ },
+ {
+  "n": 54,
+  "para": 4,
+  "text": "You've got a kid with you.",
+  "start": 98.36,
+  "end": 99.4,
+  "words": 6,
+  "chapter": "CHAPTER I · Your Birthday"
+ }
+]

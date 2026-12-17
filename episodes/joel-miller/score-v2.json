@@ -1,0 +1,26 @@
+{
+ "sections": [[0, "sparse"], [17.35, "warm"], [66.9, "tense"]],
+ "gaps": [[14.5, 2.7], [47.35, 2.7]],
+ "sfx": [
+  ["span", 0.3, 14.3, "ticking"],
+  [[1, "birthday"], "chime"],
+  [[2, "guns"], "slide", -0.2],
+  [[2, "guns"], "clank", 0.2],
+  [[2, "walls"], "crack", 0.1],
+  [[6, "choice"], "thump"],
+  [14.5, "boom"],
+  [[8, "gun"], "scribble"], [[9, "beard"], "scribble"], [[10, "scars"], "scribble"],
+  [[16, "fights"], "thump"],
+  [[17, "trouble"], "smallglass", 0.25],
+  [47.35, "boom"],
+  [[35, "on"], "click"],
+  ["span", [38, "phone"], [39, "tommy"], "buzz"],
+  ["span", 72.67, 76.4, "tv"],
+  ["span", 72.9, 83.8, "crowd"],
+  [[46, "smashes"], "glass"],
+  [[47, "shoot"], "shot"],
+  [88.9, "screech"],
+  ["span", 88.9, 99.8, "engine"],
+  ["span", 92.5, 96.6, "fire"]
+ ]
+}

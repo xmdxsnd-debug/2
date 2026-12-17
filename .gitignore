@@ -1,0 +1,6 @@
+node_modules/
+out/
+.venv/
+.models/
+episodes/zuko/asr/
+*.log

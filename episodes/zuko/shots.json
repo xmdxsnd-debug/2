@@ -1,0 +1,1352 @@
+[
+  {
+    "from": 1,
+    "to": 1,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 0.2,
+    "end": 7.8,
+    "chapter": "Ch 0"
+  },
+  {
+    "from": 2,
+    "to": 2,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 7.8,
+    "end": 13.0,
+    "chapter": "Ch 0"
+  },
+  {
+    "from": 3,
+    "to": 3,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 13.0,
+    "end": 23.3,
+    "chapter": "Ch 0"
+  },
+  {
+    "from": 4,
+    "to": 4,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 21.5,
+    "end": 24.0,
+    "chapter": "Prologue: الأمير الذي يبحث عن مكانه."
+  },
+  {
+    "from": 5,
+    "to": 5,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 24.0,
+    "end": 29.6,
+    "chapter": "Ch 1"
+  },
+  {
+    "from": 6,
+    "to": 6,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 29.6,
+    "end": 35.2,
+    "chapter": "Ch 1"
+  },
+  {
+    "from": 7,
+    "to": 7,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 35.2,
+    "end": 40.5,
+    "chapter": "Ch 1"
+  },
+  {
+    "from": 8,
+    "to": 8,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 40.5,
+    "end": 42.3,
+    "chapter": "Ch 1"
+  },
+  {
+    "from": 9,
+    "to": 9,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 42.3,
+    "end": 47.4,
+    "chapter": "Ch 1"
+  },
+  {
+    "from": 10,
+    "to": 10,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 47.4,
+    "end": 51.3,
+    "chapter": "Ch 1"
+  },
+  {
+    "from": 11,
+    "to": 11,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 51.3,
+    "end": 61.1,
+    "chapter": "Ch 1"
+  },
+  {
+    "from": 12,
+    "to": 12,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 61.1,
+    "end": 65.3,
+    "chapter": "Ch 1"
+  },
+  {
+    "from": 13,
+    "to": 13,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 65.3,
+    "end": 72.8,
+    "chapter": "Ch 1"
+  },
+  {
+    "from": 14,
+    "to": 14,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 72.8,
+    "end": 81.1,
+    "chapter": "Ch 1"
+  },
+  {
+    "from": 15,
+    "to": 15,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 81.1,
+    "end": 86.2,
+    "chapter": "Ch 1"
+  },
+  {
+    "from": 16,
+    "to": 16,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 86.2,
+    "end": 91.0,
+    "chapter": "Ch 1"
+  },
+  {
+    "from": 17,
+    "to": 17,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 91.0,
+    "end": 96.4,
+    "chapter": "Ch 1"
+  },
+  {
+    "from": 18,
+    "to": 18,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 96.4,
+    "end": 99.6,
+    "chapter": "Chapter الأول: كلمة في المجلس."
+  },
+  {
+    "from": 19,
+    "to": 19,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 99.6,
+    "end": 104.3,
+    "chapter": "Ch 2"
+  },
+  {
+    "from": 20,
+    "to": 20,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 104.3,
+    "end": 106.2,
+    "chapter": "Ch 2"
+  },
+  {
+    "from": 21,
+    "to": 21,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 106.2,
+    "end": 111.5,
+    "chapter": "Ch 2"
+  },
+  {
+    "from": 22,
+    "to": 22,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 111.5,
+    "end": 118.3,
+    "chapter": "Ch 2"
+  },
+  {
+    "from": 23,
+    "to": 23,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 118.3,
+    "end": 119.4,
+    "chapter": "Ch 2"
+  },
+  {
+    "from": 24,
+    "to": 24,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 119.4,
+    "end": 124.4,
+    "chapter": "Ch 2"
+  },
+  {
+    "from": 25,
+    "to": 25,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 124.4,
+    "end": 128.8,
+    "chapter": "Ch 2"
+  },
+  {
+    "from": 26,
+    "to": 26,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 128.8,
+    "end": 134.1,
+    "chapter": "Ch 2"
+  },
+  {
+    "from": 27,
+    "to": 27,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 134.1,
+    "end": 137.5,
+    "chapter": "Ch 2"
+  },
+  {
+    "from": 28,
+    "to": 28,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 137.5,
+    "end": 146.3,
+    "chapter": "Ch 2"
+  },
+  {
+    "from": 29,
+    "to": 29,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 146.3,
+    "end": 149.5,
+    "chapter": "Chapter الثاني: مطاردة طويلة."
+  },
+  {
+    "from": 30,
+    "to": 30,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 149.5,
+    "end": 153.0,
+    "chapter": "Ch 3"
+  },
+  {
+    "from": 31,
+    "to": 31,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 153.0,
+    "end": 158.5,
+    "chapter": "Ch 3"
+  },
+  {
+    "from": 32,
+    "to": 32,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 158.5,
+    "end": 164.4,
+    "chapter": "Ch 3"
+  },
+  {
+    "from": 33,
+    "to": 33,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 164.4,
+    "end": 168.3,
+    "chapter": "Ch 3"
+  },
+  {
+    "from": 34,
+    "to": 34,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 168.3,
+    "end": 175.6,
+    "chapter": "Ch 3"
+  },
+  {
+    "from": 35,
+    "to": 35,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 175.6,
+    "end": 179.4,
+    "chapter": "Ch 3"
+  },
+  {
+    "from": 36,
+    "to": 36,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 179.4,
+    "end": 183.4,
+    "chapter": "Ch 3"
+  },
+  {
+    "from": 37,
+    "to": 37,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 183.4,
+    "end": 189.7,
+    "chapter": "Ch 3"
+  },
+  {
+    "from": 38,
+    "to": 38,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 189.7,
+    "end": 198.9,
+    "chapter": "Ch 3"
+  },
+  {
+    "from": 39,
+    "to": 39,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 198.9,
+    "end": 201.8,
+    "chapter": "Chapter الثالث: القناع الأزرق."
+  },
+  {
+    "from": 40,
+    "to": 40,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 201.8,
+    "end": 208.9,
+    "chapter": "Ch 4"
+  },
+  {
+    "from": 41,
+    "to": 41,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 208.9,
+    "end": 213.8,
+    "chapter": "Ch 4"
+  },
+  {
+    "from": 42,
+    "to": 42,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 213.8,
+    "end": 216.8,
+    "chapter": "Ch 4"
+  },
+  {
+    "from": 43,
+    "to": 43,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 216.8,
+    "end": 222.8,
+    "chapter": "Ch 4"
+  },
+  {
+    "from": 44,
+    "to": 44,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 222.8,
+    "end": 227.3,
+    "chapter": "Ch 4"
+  },
+  {
+    "from": 45,
+    "to": 45,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 227.3,
+    "end": 234.5,
+    "chapter": "Ch 4"
+  },
+  {
+    "from": 46,
+    "to": 46,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 234.5,
+    "end": 244.8,
+    "chapter": "Ch 4"
+  },
+  {
+    "from": 47,
+    "to": 47,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 243.5,
+    "end": 246.5,
+    "chapter": "Chapter الرابع: النجاة من الجليد."
+  },
+  {
+    "from": 48,
+    "to": 48,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 246.5,
+    "end": 251.6,
+    "chapter": "Ch 5"
+  },
+  {
+    "from": 49,
+    "to": 49,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 252.0,
+    "end": 260.5,
+    "chapter": "Ch 5"
+  },
+  {
+    "from": 50,
+    "to": 50,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 260.5,
+    "end": 265.0,
+    "chapter": "Ch 5"
+  },
+  {
+    "from": 51,
+    "to": 51,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 265.0,
+    "end": 275.1,
+    "chapter": "Ch 5"
+  },
+  {
+    "from": 52,
+    "to": 52,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 275.1,
+    "end": 276.6,
+    "chapter": "Ch 5"
+  },
+  {
+    "from": 53,
+    "to": 53,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 276.6,
+    "end": 282.0,
+    "chapter": "Ch 5"
+  },
+  {
+    "from": 54,
+    "to": 54,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 282.0,
+    "end": 288.2,
+    "chapter": "Ch 5"
+  },
+  {
+    "from": 55,
+    "to": 55,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 288.2,
+    "end": 290.5,
+    "chapter": "Ch 5"
+  },
+  {
+    "from": 56,
+    "to": 56,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 290.5,
+    "end": 292.5,
+    "chapter": "Ch 5"
+  },
+  {
+    "from": 57,
+    "to": 57,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 292.5,
+    "end": 299.3,
+    "chapter": "Ch 5"
+  },
+  {
+    "from": 58,
+    "to": 58,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 299.3,
+    "end": 302.5,
+    "chapter": "Chapter الخامس: العودة المخادعة."
+  },
+  {
+    "from": 59,
+    "to": 59,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 302.5,
+    "end": 308.4,
+    "chapter": "Ch 6"
+  },
+  {
+    "from": 60,
+    "to": 60,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 308.4,
+    "end": 310.1,
+    "chapter": "Ch 6"
+  },
+  {
+    "from": 61,
+    "to": 61,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 310.1,
+    "end": 311.6,
+    "chapter": "Ch 6"
+  },
+  {
+    "from": 62,
+    "to": 62,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 311.6,
+    "end": 317.4,
+    "chapter": "Ch 6"
+  },
+  {
+    "from": 63,
+    "to": 63,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 317.4,
+    "end": 320.7,
+    "chapter": "Ch 6"
+  },
+  {
+    "from": 64,
+    "to": 64,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 320.7,
+    "end": 323.2,
+    "chapter": "Ch 6"
+  },
+  {
+    "from": 65,
+    "to": 65,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 323.2,
+    "end": 328.2,
+    "chapter": "Ch 6"
+  },
+  {
+    "from": 66,
+    "to": 66,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 328.2,
+    "end": 333.5,
+    "chapter": "Ch 6"
+  },
+  {
+    "from": 67,
+    "to": 67,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 333.5,
+    "end": 342.6,
+    "chapter": "Ch 6"
+  },
+  {
+    "from": 68,
+    "to": 68,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 342.6,
+    "end": 352.1,
+    "chapter": "Ch 6"
+  },
+  {
+    "from": 69,
+    "to": 69,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 352.1,
+    "end": 355.7,
+    "chapter": "Chapter السادس: اختيار في الظلام."
+  },
+  {
+    "from": 70,
+    "to": 70,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 355.7,
+    "end": 360.5,
+    "chapter": "Ch 7"
+  },
+  {
+    "from": 71,
+    "to": 71,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 360.5,
+    "end": 364.5,
+    "chapter": "Ch 7"
+  },
+  {
+    "from": 72,
+    "to": 72,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 364.5,
+    "end": 367.1,
+    "chapter": "Ch 7"
+  },
+  {
+    "from": 73,
+    "to": 73,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 367.1,
+    "end": 373.6,
+    "chapter": "Ch 7"
+  },
+  {
+    "from": 74,
+    "to": 74,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 373.6,
+    "end": 376.7,
+    "chapter": "Ch 7"
+  },
+  {
+    "from": 75,
+    "to": 75,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 376.7,
+    "end": 385.1,
+    "chapter": "Ch 7"
+  },
+  {
+    "from": 76,
+    "to": 76,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 385.1,
+    "end": 387.2,
+    "chapter": "Ch 7"
+  },
+  {
+    "from": 77,
+    "to": 77,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 387.2,
+    "end": 390.7,
+    "chapter": "Ch 7"
+  },
+  {
+    "from": 78,
+    "to": 78,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 390.7,
+    "end": 395.8,
+    "chapter": "Ch 7"
+  },
+  {
+    "from": 79,
+    "to": 79,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 395.8,
+    "end": 400.9,
+    "chapter": "Ch 7"
+  },
+  {
+    "from": 80,
+    "to": 80,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 400.9,
+    "end": 411.3,
+    "chapter": "Ch 7"
+  },
+  {
+    "from": 81,
+    "to": 81,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 414.5,
+    "end": 417.6,
+    "chapter": "Chapter السابع: السجن والمرآة."
+  },
+  {
+    "from": 82,
+    "to": 82,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 417.6,
+    "end": 420.5,
+    "chapter": "Ch 8"
+  },
+  {
+    "from": 83,
+    "to": 83,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 420.5,
+    "end": 426.1,
+    "chapter": "Ch 8"
+  },
+  {
+    "from": 84,
+    "to": 84,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 426.1,
+    "end": 430.9,
+    "chapter": "Ch 8"
+  },
+  {
+    "from": 85,
+    "to": 85,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 430.9,
+    "end": 432.8,
+    "chapter": "Ch 8"
+  },
+  {
+    "from": 86,
+    "to": 86,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 432.8,
+    "end": 437.8,
+    "chapter": "Ch 8"
+  },
+  {
+    "from": 87,
+    "to": 87,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 437.8,
+    "end": 442.6,
+    "chapter": "Ch 8"
+  },
+  {
+    "from": 88,
+    "to": 88,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 442.6,
+    "end": 450.2,
+    "chapter": "Ch 8"
+  },
+  {
+    "from": 89,
+    "to": 89,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 450.2,
+    "end": 452.7,
+    "chapter": "Ch 8"
+  },
+  {
+    "from": 90,
+    "to": 90,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 452.7,
+    "end": 456.3,
+    "chapter": "Ch 8"
+  },
+  {
+    "from": 91,
+    "to": 91,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 456.3,
+    "end": 460.0,
+    "chapter": "Ch 8"
+  },
+  {
+    "from": 92,
+    "to": 92,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 460.0,
+    "end": 461.6,
+    "chapter": "Ch 8"
+  },
+  {
+    "from": 93,
+    "to": 93,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 461.6,
+    "end": 463.9,
+    "chapter": "Ch 8"
+  },
+  {
+    "from": 94,
+    "to": 94,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 463.9,
+    "end": 468.4,
+    "chapter": "Ch 8"
+  },
+  {
+    "from": 95,
+    "to": 95,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 468.4,
+    "end": 475.9,
+    "chapter": "Ch 8"
+  },
+  {
+    "from": 96,
+    "to": 96,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 475.9,
+    "end": 477.7,
+    "chapter": "Ch 8"
+  },
+  {
+    "from": 97,
+    "to": 97,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 477.7,
+    "end": 480.4,
+    "chapter": "Chapter الثامن: باب إلى الحقيقة."
+  },
+  {
+    "from": 98,
+    "to": 98,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 480.4,
+    "end": 485.0,
+    "chapter": "Ch 9"
+  },
+  {
+    "from": 99,
+    "to": 99,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 485.0,
+    "end": 489.1,
+    "chapter": "Ch 9"
+  },
+  {
+    "from": 100,
+    "to": 100,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 489.1,
+    "end": 493.4,
+    "chapter": "Ch 9"
+  },
+  {
+    "from": 101,
+    "to": 101,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 493.4,
+    "end": 497.1,
+    "chapter": "Ch 9"
+  },
+  {
+    "from": 102,
+    "to": 102,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 497.1,
+    "end": 499.9,
+    "chapter": "Ch 9"
+  },
+  {
+    "from": 103,
+    "to": 103,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 499.9,
+    "end": 506.6,
+    "chapter": "Ch 9"
+  },
+  {
+    "from": 104,
+    "to": 104,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 506.6,
+    "end": 513.1,
+    "chapter": "Ch 9"
+  },
+  {
+    "from": 105,
+    "to": 105,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 513.1,
+    "end": 517.3,
+    "chapter": "Ch 9"
+  },
+  {
+    "from": 106,
+    "to": 106,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 517.3,
+    "end": 519.2,
+    "chapter": "Ch 9"
+  },
+  {
+    "from": 107,
+    "to": 107,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 519.2,
+    "end": 524.2,
+    "chapter": "Ch 9"
+  },
+  {
+    "from": 108,
+    "to": 108,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 524.2,
+    "end": 533.9,
+    "chapter": "Ch 9"
+  },
+  {
+    "from": 109,
+    "to": 109,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 533.9,
+    "end": 538.2,
+    "chapter": "Ch 9"
+  },
+  {
+    "from": 110,
+    "to": 110,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 538.2,
+    "end": 547.0,
+    "chapter": "Ch 9"
+  },
+  {
+    "from": 111,
+    "to": 111,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 547.0,
+    "end": 554.0,
+    "chapter": "Ch 9"
+  },
+  {
+    "from": 112,
+    "to": 112,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 554.0,
+    "end": 557.8,
+    "chapter": "Chapter التاسع: النار التي تختارها."
+  },
+  {
+    "from": 113,
+    "to": 113,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 557.8,
+    "end": 561.4,
+    "chapter": "Ch 10"
+  },
+  {
+    "from": 114,
+    "to": 114,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 561.4,
+    "end": 565.9,
+    "chapter": "Ch 10"
+  },
+  {
+    "from": 115,
+    "to": 115,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 565.9,
+    "end": 568.9,
+    "chapter": "Ch 10"
+  },
+  {
+    "from": 116,
+    "to": 116,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 568.9,
+    "end": 574.6,
+    "chapter": "Ch 10"
+  },
+  {
+    "from": 117,
+    "to": 117,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 574.6,
+    "end": 576.6,
+    "chapter": "Ch 10"
+  },
+  {
+    "from": 118,
+    "to": 118,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 576.6,
+    "end": 580.6,
+    "chapter": "Ch 10"
+  },
+  {
+    "from": 119,
+    "to": 119,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 580.6,
+    "end": 586.6,
+    "chapter": "Ch 10"
+  },
+  {
+    "from": 120,
+    "to": 120,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 586.6,
+    "end": 589.8,
+    "chapter": "Ch 10"
+  },
+  {
+    "from": 121,
+    "to": 121,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 589.8,
+    "end": 591.9,
+    "chapter": "Ch 10"
+  },
+  {
+    "from": 122,
+    "to": 122,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 591.9,
+    "end": 594.5,
+    "chapter": "Ch 10"
+  },
+  {
+    "from": 123,
+    "to": 123,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 594.5,
+    "end": 598.0,
+    "chapter": "Ch 10"
+  },
+  {
+    "from": 124,
+    "to": 124,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 598.0,
+    "end": 604.4,
+    "chapter": "Ch 10"
+  },
+  {
+    "from": 125,
+    "to": 125,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 604.4,
+    "end": 607.8,
+    "chapter": "Ch 10"
+  },
+  {
+    "from": 126,
+    "to": 126,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 607.8,
+    "end": 615.6,
+    "chapter": "Ch 10"
+  },
+  {
+    "from": 127,
+    "to": 127,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 615.6,
+    "end": 618.7,
+    "chapter": "Ch 10"
+  },
+  {
+    "from": 128,
+    "to": 128,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 618.7,
+    "end": 626.6,
+    "chapter": "Ch 10"
+  },
+  {
+    "from": 129,
+    "to": 129,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 626.6,
+    "end": 633.5,
+    "chapter": "Ch 10"
+  },
+  {
+    "from": 130,
+    "to": 130,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 633.5,
+    "end": 636.5,
+    "chapter": "Final Chapter: بعد انتهاء الحرب."
+  },
+  {
+    "from": 131,
+    "to": 131,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 636.5,
+    "end": 643.9,
+    "chapter": "Ch 11"
+  },
+  {
+    "from": 132,
+    "to": 132,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 643.9,
+    "end": 653.4,
+    "chapter": "Ch 11"
+  },
+  {
+    "from": 133,
+    "to": 133,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 653.4,
+    "end": 658.6,
+    "chapter": "Ch 11"
+  },
+  {
+    "from": 134,
+    "to": 134,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 658.6,
+    "end": 668.4,
+    "chapter": "Ch 11"
+  },
+  {
+    "from": 135,
+    "to": 135,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 668.4,
+    "end": 672.1,
+    "chapter": "Ch 11"
+  },
+  {
+    "from": 136,
+    "to": 136,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 672.1,
+    "end": 680.2,
+    "chapter": "Ch 11"
+  },
+  {
+    "from": 137,
+    "to": 137,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 680.2,
+    "end": 684.2,
+    "chapter": "Ch 11"
+  },
+  {
+    "from": 138,
+    "to": 138,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 684.2,
+    "end": 687.0,
+    "chapter": "Ch 11"
+  },
+  {
+    "from": 139,
+    "to": 139,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 687.0,
+    "end": 691.4,
+    "chapter": "Ch 11"
+  },
+  {
+    "from": 140,
+    "to": 140,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 691.4,
+    "end": 700.1,
+    "chapter": "Ch 11"
+  },
+  {
+    "from": 141,
+    "to": 141,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 700.1,
+    "end": 709.7,
+    "chapter": "Ch 11"
+  },
+  {
+    "from": 142,
+    "to": 142,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 709.7,
+    "end": 712.4,
+    "chapter": "Ch 11"
+  },
+  {
+    "from": 143,
+    "to": 143,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 712.4,
+    "end": 718.3,
+    "chapter": "Ch 11"
+  },
+  {
+    "from": 144,
+    "to": 144,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 718.3,
+    "end": 728.6,
+    "chapter": "Ch 11"
+  },
+  {
+    "from": 145,
+    "to": 145,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 728.6,
+    "end": 732.8,
+    "chapter": "Ch 11"
+  },
+  {
+    "from": 146,
+    "to": 146,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 732.8,
+    "end": 741.8,
+    "chapter": "Ch 11"
+  },
+  {
+    "from": 147,
+    "to": 147,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 741.8,
+    "end": 743.8,
+    "chapter": "Outro: الخاتمة."
+  },
+  {
+    "from": 148,
+    "to": 148,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 743.8,
+    "end": 748.7,
+    "chapter": "Ch 12"
+  },
+  {
+    "from": 149,
+    "to": 149,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 748.7,
+    "end": 753.9,
+    "chapter": "Ch 12"
+  },
+  {
+    "from": 150,
+    "to": 150,
+    "loc": "PALACE",
+    "out": "cut",
+    "start": 753.9,
+    "end": 755.8,
+    "chapter": "Ch 12"
+  }
+]

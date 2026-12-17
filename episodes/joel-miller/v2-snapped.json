@@ -1,0 +1,542 @@
+[
+ {
+  "n": 1,
+  "para": 0,
+  "text": "If you were born as Joel Miller, you'd lose your daughter on your birthday.",
+  "start": 0.21,
+  "end": 3.22,
+  "words": 14,
+  "chapter": "HOOK",
+  "whisperStart": 0
+ },
+ {
+  "n": 2,
+  "para": 0,
+  "text": "Then spend twenty years smuggling guns behind military walls.",
+  "start": 3.61,
+  "end": 6.68,
+  "words": 9,
+  "chapter": "HOOK",
+  "whisperStart": 3.5
+ },
+ {
+  "n": 3,
+  "para": 0,
+  "text": "Then cross America with a girl who might save the human race.",
+  "start": 7.05,
+  "end": 9.84,
+  "words": 12,
+  "chapter": "HOOK",
+  "whisperStart": 6.96
+ },
+ {
+  "n": 4,
+  "para": 0,
+  "text": "And what finally kills you?",
+  "start": 10.29,
+  "end": 11.46,
+  "words": 5,
+  "chapter": "HOOK",
+  "whisperStart": 10.28
+ },
+ {
+  "n": 5,
+  "para": 0,
+  "text": "Not the infected.",
+  "start": 11.79,
+  "end": 12.48,
+  "words": 3,
+  "chapter": "HOOK",
+  "whisperStart": 11.74
+ },
+ {
+  "n": 6,
+  "para": 0,
+  "text": "One choice you made for her.",
+  "start": 12.99,
+  "end": 14.3,
+  "words": 6,
+  "chapter": "HOOK",
+  "whisperStart": 12.98
+ },
+ {
+  "n": 7,
+  "para": 1,
+  "text": "But first, you're just a kid in Austin, Texas.",
+  "start": 17.35,
+  "end": 19.62,
+  "words": 9,
+  "chapter": "PROLOGUE \u00b7 Austin",
+  "whisperStart": 17.32
+ },
+ {
+  "n": 8,
+  "para": 1,
+  "text": "No gun.",
+  "start": 20.33,
+  "end": 20.84,
+  "words": 2,
+  "chapter": "PROLOGUE \u00b7 Austin",
+  "whisperStart": 20.3
+ },
+ {
+  "n": 9,
+  "para": 1,
+  "text": "No beard.",
+  "start": 21.18,
+  "end": 21.72,
+  "words": 2,
+  "chapter": "PROLOGUE \u00b7 Austin",
+  "whisperStart": 21.16
+ },
+ {
+  "n": 10,
+  "para": 1,
+  "text": "No scars.",
+  "start": 22.08,
+  "end": 22.7,
+  "words": 2,
+  "chapter": "PROLOGUE \u00b7 Austin",
+  "whisperStart": 22.06
+ },
+ {
+  "n": 11,
+  "para": 1,
+  "text": "The games never show your childhood.",
+  "start": 23.26,
+  "end": 24.86,
+  "words": 6,
+  "chapter": "PROLOGUE \u00b7 Austin",
+  "whisperStart": 23.22
+ },
+ {
+  "n": 12,
+  "para": 1,
+  "text": "So here's what we can piece together.",
+  "start": 25.39,
+  "end": 26.74,
+  "words": 7,
+  "chapter": "PROLOGUE \u00b7 Austin",
+  "whisperStart": 25.42
+ },
+ {
+  "n": 13,
+  "para": 1,
+  "text": "You grow up with a little brother.",
+  "start": 27.22,
+  "end": 28.46,
+  "words": 7,
+  "chapter": "PROLOGUE \u00b7 Austin",
+  "whisperStart": 27.24
+ },
+ {
+  "n": 14,
+  "para": 1,
+  "text": "His name is Tommy.",
+  "start": 28.9,
+  "end": 29.74,
+  "words": 4,
+  "chapter": "PROLOGUE \u00b7 Austin",
+  "whisperStart": 28.88
+ },
+ {
+  "n": 15,
+  "para": 1,
+  "text": "He follows you everywhere.",
+  "start": 30.22,
+  "end": 31.3,
+  "words": 4,
+  "chapter": "PROLOGUE \u00b7 Austin",
+  "whisperStart": 30.18
+ },
+ {
+  "n": 16,
+  "para": 1,
+  "text": "Into fights.",
+  "start": 31.76,
+  "end": 32.3,
+  "words": 2,
+  "chapter": "PROLOGUE \u00b7 Austin",
+  "whisperStart": 31.78
+ },
+ {
+  "n": 17,
+  "para": 1,
+  "text": "Into trouble.",
+  "start": 32.78,
+  "end": 33.3,
+  "words": 2,
+  "chapter": "PROLOGUE \u00b7 Austin",
+  "whisperStart": 32.8
+ },
+ {
+  "n": 18,
+  "para": 1,
+  "text": "You're barely twenty when you become a dad.",
+  "start": 33.77,
+  "end": 35.5,
+  "words": 8,
+  "chapter": "PROLOGUE \u00b7 Austin",
+  "whisperStart": 33.76
+ },
+ {
+  "n": 19,
+  "para": 1,
+  "text": "A daughter.",
+  "start": 35.97,
+  "end": 36.38,
+  "words": 2,
+  "chapter": "PROLOGUE \u00b7 Austin",
+  "whisperStart": 35.88
+ },
+ {
+  "n": 20,
+  "para": 1,
+  "text": "Sarah.",
+  "start": 36.79,
+  "end": 37.1,
+  "words": 1,
+  "chapter": "PROLOGUE \u00b7 Austin",
+  "whisperStart": 36.76
+ },
+ {
+  "n": 21,
+  "para": 1,
+  "text": "It's just the two of you.",
+  "start": 37.61,
+  "end": 38.76,
+  "words": 6,
+  "chapter": "PROLOGUE \u00b7 Austin",
+  "whisperStart": 37.6
+ },
+ {
+  "n": 22,
+  "para": 1,
+  "text": "You work construction.",
+  "start": 39.08,
+  "end": 40,
+  "words": 3,
+  "chapter": "PROLOGUE \u00b7 Austin",
+  "whisperStart": 39.04
+ },
+ {
+  "n": 23,
+  "para": 1,
+  "text": "Long days.",
+  "start": 40.71,
+  "end": 41.4,
+  "words": 2,
+  "chapter": "PROLOGUE \u00b7 Austin",
+  "whisperStart": 40.76
+ },
+ {
+  "n": 24,
+  "para": 1,
+  "text": "Small money.",
+  "start": 41.74,
+  "end": 42.34,
+  "words": 2,
+  "chapter": "PROLOGUE \u00b7 Austin",
+  "whisperStart": 41.86
+ },
+ {
+  "n": 25,
+  "para": 1,
+  "text": "You miss her games.",
+  "start": 42.69,
+  "end": 43.5,
+  "words": 4,
+  "chapter": "PROLOGUE \u00b7 Austin",
+  "whisperStart": 42.66
+ },
+ {
+  "n": 26,
+  "para": 1,
+  "text": "You miss dinners.",
+  "start": 43.84,
+  "end": 44.44,
+  "words": 3,
+  "chapter": "PROLOGUE \u00b7 Austin",
+  "whisperStart": 43.88
+ },
+ {
+  "n": 27,
+  "para": 1,
+  "text": "But every night, she waits up for you.",
+  "start": 44.96,
+  "end": 46.82,
+  "words": 8,
+  "chapter": "PROLOGUE \u00b7 Austin",
+  "whisperStart": 44.84
+ },
+ {
+  "n": 28,
+  "para": 2,
+  "text": "September, 2013.",
+  "start": 50.02,
+  "end": 51.16,
+  "words": 2,
+  "chapter": "CHAPTER I \u00b7 Your Birthday",
+  "whisperStart": 50.12
+ },
+ {
+  "n": 29,
+  "para": 2,
+  "text": "You turn thirty-two.",
+  "start": 51.96,
+  "end": 52.84,
+  "words": 3,
+  "chapter": "CHAPTER I \u00b7 Your Birthday",
+  "whisperStart": 51.88
+ },
+ {
+  "n": 30,
+  "para": 2,
+  "text": "You come home late, again.",
+  "start": 53.39,
+  "end": 54.84,
+  "words": 5,
+  "chapter": "CHAPTER I \u00b7 Your Birthday",
+  "whisperStart": 53.36
+ },
+ {
+  "n": 31,
+  "para": 2,
+  "text": "Sarah is half asleep on the couch.",
+  "start": 55.4,
+  "end": 57.02,
+  "words": 7,
+  "chapter": "CHAPTER I \u00b7 Your Birthday",
+  "whisperStart": 55.54
+ },
+ {
+  "n": 32,
+  "para": 2,
+  "text": "She's been saving up for a present.",
+  "start": 57.55,
+  "end": 58.96,
+  "words": 7,
+  "chapter": "CHAPTER I \u00b7 Your Birthday",
+  "whisperStart": 57.56
+ },
+ {
+  "n": 33,
+  "para": 2,
+  "text": "A watch.",
+  "start": 59.45,
+  "end": 59.88,
+  "words": 2,
+  "chapter": "CHAPTER I \u00b7 Your Birthday",
+  "whisperStart": 59.4
+ },
+ {
+  "n": 34,
+  "para": 2,
+  "text": "Your old one broke, she says.",
+  "start": 60.39,
+  "end": 61.9,
+  "words": 6,
+  "chapter": "CHAPTER I \u00b7 Your Birthday",
+  "whisperStart": 60.36
+ },
+ {
+  "n": 35,
+  "para": 2,
+  "text": "You put it on.",
+  "start": 62.43,
+  "end": 63.06,
+  "words": 4,
+  "chapter": "CHAPTER I \u00b7 Your Birthday",
+  "whisperStart": 62.36
+ },
+ {
+  "n": 36,
+  "para": 2,
+  "text": "You promise her a movie night.",
+  "start": 63.62,
+  "end": 64.86,
+  "words": 6,
+  "chapter": "CHAPTER I \u00b7 Your Birthday",
+  "whisperStart": 63.58
+ },
+ {
+  "n": 37,
+  "para": 2,
+  "text": "She falls asleep before it starts.",
+  "start": 65.14,
+  "end": 66.62,
+  "words": 6,
+  "chapter": "CHAPTER I \u00b7 Your Birthday",
+  "whisperStart": 65.08
+ },
+ {
+  "n": 38,
+  "para": 3,
+  "text": "A few hours later, the phone rings.",
+  "start": 66.9,
+  "end": 69.12,
+  "words": 7,
+  "chapter": "CHAPTER I \u00b7 Your Birthday",
+  "whisperStart": 66.9
+ },
+ {
+  "n": 39,
+  "para": 3,
+  "text": "It's Tommy, shouting.",
+  "start": 69.47,
+  "end": 70.58,
+  "words": 3,
+  "chapter": "CHAPTER I \u00b7 Your Birthday",
+  "whisperStart": 69.54
+ },
+ {
+  "n": 40,
+  "para": 3,
+  "text": "Something about the neighbours.",
+  "start": 71.09,
+  "end": 72.1,
+  "words": 4,
+  "chapter": "CHAPTER I \u00b7 Your Birthday",
+  "whisperStart": 71.18
+ },
+ {
+  "n": 41,
+  "para": 3,
+  "text": "On TV, the hospitals are full.",
+  "start": 72.67,
+  "end": 74.42,
+  "words": 6,
+  "chapter": "CHAPTER I \u00b7 Your Birthday",
+  "whisperStart": 72.66
+ },
+ {
+  "n": 42,
+  "para": 3,
+  "text": "People are attacking people.",
+  "start": 74.91,
+  "end": 76.12,
+  "words": 4,
+  "chapter": "CHAPTER I \u00b7 Your Birthday",
+  "whisperStart": 74.9
+ },
+ {
+  "n": 43,
+  "para": 3,
+  "text": "A fungus called Cordyceps has jumped from insects to humans.",
+  "start": 76.53,
+  "end": 79.96,
+  "words": 10,
+  "chapter": "CHAPTER I \u00b7 Your Birthday",
+  "whisperStart": 76.5
+ },
+ {
+  "n": 44,
+  "para": 3,
+  "text": "It grows inside the brain.",
+  "start": 80.46,
+  "end": 81.72,
+  "words": 5,
+  "chapter": "CHAPTER I \u00b7 Your Birthday",
+  "whisperStart": 80.44
+ },
+ {
+  "n": 45,
+  "para": 3,
+  "text": "And it takes over.",
+  "start": 82.33,
+  "end": 83.22,
+  "words": 4,
+  "chapter": "CHAPTER I \u00b7 Your Birthday",
+  "whisperStart": 82.32
+ },
+ {
+  "n": 46,
+  "para": 4,
+  "text": "Your neighbour smashes through the back door.",
+  "start": 83.97,
+  "end": 85.56,
+  "words": 7,
+  "chapter": "CHAPTER I \u00b7 Your Birthday",
+  "whisperStart": 83.9
+ },
+ {
+  "n": 47,
+  "para": 4,
+  "text": "You shoot him.",
+  "start": 86.06,
+  "end": 86.76,
+  "words": 3,
+  "chapter": "CHAPTER I \u00b7 Your Birthday",
+  "whisperStart": 86.04
+ },
+ {
+  "n": 48,
+  "para": 4,
+  "text": "The first man you've ever killed.",
+  "start": 87.15,
+  "end": 88.48,
+  "words": 6,
+  "chapter": "CHAPTER I \u00b7 Your Birthday",
+  "whisperStart": 87.12
+ },
+ {
+  "n": 49,
+  "para": 4,
+  "text": "Tommy pulls up in his truck.",
+  "start": 88.9,
+  "end": 90.18,
+  "words": 6,
+  "chapter": "CHAPTER I \u00b7 Your Birthday",
+  "whisperStart": 89.14
+ },
+ {
+  "n": 50,
+  "para": 4,
+  "text": "The three of you drive into chaos.",
+  "start": 90.63,
+  "end": 92.06,
+  "words": 7,
+  "chapter": "CHAPTER I \u00b7 Your Birthday",
+  "whisperStart": 90.6
+ },
+ {
+  "n": 51,
+  "para": 4,
+  "text": "The town is on fire.",
+  "start": 92.65,
+  "end": 93.66,
+  "words": 5,
+  "chapter": "CHAPTER I \u00b7 Your Birthday",
+  "whisperStart": 92.6
+ },
+ {
+  "n": 52,
+  "para": 4,
+  "text": "A family waves for help on the side of the road.",
+  "start": 94.1,
+  "end": 96.2,
+  "words": 11,
+  "chapter": "CHAPTER I \u00b7 Your Birthday",
+  "whisperStart": 94.06
+ },
+ {
+  "n": 53,
+  "para": 4,
+  "text": "You tell Tommy not to stop.",
+  "start": 96.65,
+  "end": 97.98,
+  "words": 6,
+  "chapter": "CHAPTER I \u00b7 Your Birthday",
+  "whisperStart": 96.62
+ },
+ {
+  "n": 54,
+  "para": 4,
+  "text": "You've got a kid with you.",
+  "start": 98.4,
+  "end": 99.4,
+  "words": 6,
+  "chapter": "CHAPTER I \u00b7 Your Birthday",
+  "whisperStart": 98.36
+ }
+]

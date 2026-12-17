@@ -1,0 +1,39 @@
+# Joel Miller · first 100 s, v2 (built on the real voice). Fixes from the 1-minute study:
+# characters big (mid-shot or closer), rooms full of objects, dark warm light, something moves in every shot,
+# the hook told through one object (Sarah's watch), words become objects.
+# sentences | location | framing | cast + action | text / props | camera | out
+
+# ---------- HOOK: one object ----------
+1-2 | watch-macro | EXTREME CLOSE | the watch on Joel's wrist, lamp light on wood; date clicks 25>26, a girl's reflection fades; hands spin, year rolls 2013>2033, the glass cracks | date 26, year ring | slow push in | cut
+3-6 | map-table | CLOSE > MEDIUM | continuous pull back: wrist on an old map, red route draws Boston > Salt Lake; reveal Joel 2033 at the table in lamp light; his hand closes into a fist | route, city names | long pull out | CHAPTER
+
+# ---------- PROLOGUE · Austin (title card in the gap) ----------
+7 | kid-bedroom | MEDIUM | kid Joel sits up on the bottom bunk, sunset through the window, room full of toys | tag AUSTIN, TEXAS · 1991 | slow push | cut
+8-10 | kid-bedroom | INSERT | three crayon drawings pinned on the wall go grey one by one: a gun, a bearded man, a scar | - | step pans | cut
+11-12 | photo-album | INSERT | a hand lays the first photo into an empty album page | - | push in | cut
+13-14 | kid-bedroom | MEDIUM | little Tommy climbs down from the top bunk and copies Joel's pose | label TOMMY | hold | cut
+15-17 | back-yard | WIDE | golden hour; the brothers walk shoulder to shoulder; a baseball smashes a window and they bolt | - | track, whip | whip
+18-20 | baby-hands | CLOSE | young Joel's big hands hold a newborn; her hand grabs his finger | label SARAH | slow push | cut
+21 | kitchen-night | MEDIUM | small kitchen full of things, one lamp: Joel feeds little Sarah in a high chair | - | drift | cut
+22-24 | work-hands | INSERT | hands with a hammer on a beam; a pay stub slides under a coffee mug | PAY $412.60 | punch in | cut
+25 | front-door | INSERT | muddy little soccer cleats and a ball by the front door | - | push in | cut
+26 | kitchen-night | INSERT | plate under foil, sticky note | DINNER'S IN THE FRIDGE ♥ S | push in | cut
+27 | living-night | MEDIUM | Sarah at the window in the porch light; headlights sweep her face; she smiles | - | slow push | CHAPTER
+
+# ---------- CHAPTER I · Your Birthday ----------
+28-29 | living-night | INSERT | kitchen calendar SEPTEMBER 2013, 26 circled; tilt down to a cupcake with a lit candle | DAD'S BIRTHDAY, 32 | tilt down | cut
+30-31 | living-night | WIDE | Joel 2013 comes in the door with his keys; Sarah half asleep on the couch, TV glow (ANCHOR) | clock 11:52 | slow push | cut
+32-33 | living-night | CLOSE | Sarah holds out a small box; it opens: a watch | - | push in | cut
+34 | living-night | MEDIUM | two-shot on the couch, Sarah talking, pointing at the old broken watch | - | hold | cut
+35 | watch-macro | INSERT | the new watch clicks shut on his wrist | - | push in | cut
+36-37 | living-night | MEDIUM | the couch: Sarah falls asleep on his shoulder, Joel smiles, TV menu glow | - | slow push | dip
+38-40 | kitchen-night | CLOSE | dark kitchen: phone buzzing on the counter, then Joel answering, worried | TOMMY · 2:13 AM | push in | cut
+41-42 | tv-news | INSERT | TV news: crowd silhouettes running | BREAKING · HOSPITALS OVERWHELMED | push in | cut
+43-45 | diagram | INSERT | drawn on paper: ant > human; a brain outline gets covered in fungus threads | CORDYCEPS | lines draw on | cut
+46 | kitchen-night | WIDE | the back door glass smashes; a runner bursts in | - | shake | flash
+47-48 | kitchen-night | CLOSE | muzzle flash; then Joel's shaking hand lowers the gun | - | hold | cut
+49 | street-night | WIDE | Tommy's truck skids up, headlights in the smoke | - | hold | cut
+50 | truck-cab | MEDIUM | Tommy driving, Sarah in the middle, Joel at the window, fire light flickering | - | handheld shake | cut
+51 | burning-town | WIDE | through the windshield: houses burning | - | push (driving) | cut
+52 | burning-town | MEDIUM | a family waving for help slides past the side window | - | track left | cut
+53-54 | truck-cab | CLOSE | Joel tells Tommy to keep driving; Sarah looks back at the family | - | slow push | dip
