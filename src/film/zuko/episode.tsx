@@ -122,17 +122,15 @@ export const ZUKO_SHOTS: ShotFn[] = SENTENCES.map((s, idx) => {
   return ({f, d, t}) => {
     // Chapter card shot
     if (s.isChapter) {
-      const p = PALETTE[theme];
       return {
         world: (
           <g>
             <SceneBg theme={theme} f={f} />
             <ChapterCard
-              n={s.chapter}
+              num={String(s.chapter)}
               title={s.text}
               f={f}
-              d={d}
-              accent={p.accent}
+              total={d}
             />
           </g>
         ),
