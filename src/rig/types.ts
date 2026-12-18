@@ -14,6 +14,7 @@ export interface Build {
   waist?: number; // 0..1 how much the torso narrows at the waist (women)
 }
 export const MAN: Build = {s: 1, w: 1, head: 1};
+export const WOMAN: Build = {s: 0.9, w: 0.84, head: 0.98, waist: 0.45};
 
 export interface Top {
   kind: 'plaid' | 'solid';
